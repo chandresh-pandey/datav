@@ -1,0 +1,1201 @@
+Order_ID,Date,Region,Category,Product,Quantity,Unit_Price,Sales,Profit,Payment_Method
+ORD1929,2024-01-01,South,Furniture,Office Chair,1,6151.21,6151.21,540.03,Credit Card
+ORD1368,2024-01-01,East,Electronics,Headphones,5,1763.25,8816.25,2061.67,Cash
+ORD2097,2024-01-01,North,Home & Kitchen,Mixer,1,2483.29,2483.29,380.52,Net Banking
+ORD1776,2024-01-02,West,Furniture,Desk,2,9654.97,19309.94,1621.96,Debit Card
+ORD1699,2024-01-02,South,Clothing,Jacket,7,3099.01,21693.07,4382.11,UPI
+ORD1642,2024-01-03,West,Home & Kitchen,Cookware Set,1,2953.82,2953.82,300.99,UPI
+ORD1324,2024-01-04,West,Home & Kitchen,Mixer,5,2655.51,13277.55,3701.99,UPI
+ORD1130,2024-01-04,East,Electronics,Mouse,4,652.85,2611.4,562.65,UPI
+ORD1585,2024-01-06,East,Home & Kitchen,Toaster,4,1706.8,6827.2,1466.68,UPI
+ORD1011,2024-01-06,South,Home & Kitchen,Mixer,6,2823.8,16942.8,3608.31,Cash
+ORD2185,2024-01-07,South,Furniture,Desk,5,9129.49,45647.45,6412.03,Debit Card
+ORD1676,2024-01-08,South,Furniture,Desk,5,9559.26,47796.3,8172.45,Net Banking
+ORD1391,2024-01-09,North,Furniture,Lamp,4,1186.8,4747.2,1300.92,Net Banking
+ORD1845,2024-01-11,West,Clothing,T-Shirt,3,522.69,1568.07,173.37,Credit Card
+ORD2133,2024-01-12,North,Furniture,Desk,4,8572.34,34289.36,3634.99,Credit Card
+ORD1411,2024-01-12,East,Electronics,Mouse,2,640.74,1281.48,318.49,Credit Card
+ORD1707,2024-01-13,East,Clothing,T-Shirt,7,545.62,3819.34,431.11,Cash
+ORD1959,2024-01-13,East,Clothing,Jeans,6,1305.18,7831.08,2122.82,Credit Card
+ORD1163,2024-01-13,South,Clothing,T-Shirt,7,631.36,4419.52,870.33,UPI
+ORD2115,2024-01-14,West,Electronics,Headphones,6,1800.67,10804.02,2728.51,Credit Card
+ORD1868,2024-01-14,East,Furniture,Office Chair,2,5316.4,10632.8,1937.87,Net Banking
+ORD1160,2024-01-14,West,Furniture,Desk,3,7646.99,22940.97,5162.56,Cash
+ORD1834,2024-01-15,East,Electronics,Headphones,5,1748.24,8741.2,1637.2,Debit Card
+ORD1381,2024-01-16,East,Home & Kitchen,Water Bottle,6,497.09,2982.54,331.3,Cash
+ORD2038,2024-01-17,South,Electronics,Mouse,3,655.94,1967.82,509.63,Debit Card
+ORD1175,2024-01-17,West,Clothing,Jacket,4,3202.55,12810.2,1991.08,Cash
+ORD1578,2024-01-18,East,Clothing,T-Shirt,3,622.83,1868.49,189.95,UPI
+ORD1046,2024-01-19,West,Home & Kitchen,Toaster,4,1931.46,7725.84,1597.67,UPI
+ORD1512,2024-01-19,West,Furniture,Bookshelf,7,4457.84,31204.88,5390.45,UPI
+ORD1639,2024-01-20,North,Clothing,T-Shirt,5,558.82,2794.1,614.66,Cash
+ORD2181,2024-01-20,West,Electronics,Mouse,4,579.48,2317.92,555.29,Debit Card
+ORD1773,2024-01-21,North,Electronics,Keyboard,6,1263.33,7579.98,1127.46,Net Banking
+ORD1195,2024-01-22,North,Electronics,Keyboard,7,1062.82,7439.74,1959.4,Credit Card
+ORD1909,2024-01-22,North,Home & Kitchen,Mixer,2,2981.93,5963.86,1065.71,Credit Card
+ORD2084,2024-01-23,North,Clothing,Jeans,3,1593.18,4779.54,523.6,Credit Card
+ORD2173,2024-01-23,West,Clothing,Jacket,4,2922.65,11690.6,2652.44,Cash
+ORD1729,2024-01-23,South,Furniture,Desk,5,9305.38,46526.9,5364.18,UPI
+ORD1852,2024-01-23,West,Furniture,Office Chair,6,6135.21,36811.26,9984.59,Credit Card
+ORD1830,2024-01-23,North,Clothing,Jeans,1,1479.97,1479.97,247.18,Debit Card
+ORD1847,2024-01-24,East,Furniture,Lamp,5,1176.67,5883.35,1380.23,UPI
+ORD1425,2024-01-24,West,Clothing,Jeans,6,1307.33,7843.98,930.2,Credit Card
+ORD1657,2024-01-25,North,Furniture,Bookshelf,4,4476.91,17907.64,1770.1,UPI
+ORD1431,2024-01-25,West,Clothing,Jacket,1,3026.96,3026.96,726.0,Cash
+ORD1277,2024-01-27,South,Electronics,Keyboard,3,1212.46,3637.38,1013.77,Net Banking
+ORD1085,2024-01-27,West,Clothing,Jacket,7,2384.56,16691.92,1507.81,Cash
+ORD1675,2024-01-27,South,Electronics,Mouse,4,719.26,2877.04,324.06,Debit Card
+ORD1420,2024-01-29,West,Clothing,Jeans,6,1397.73,8386.38,878.79,Credit Card
+ORD2064,2024-01-30,West,Electronics,Keyboard,4,1350.46,5401.84,871.73,Credit Card
+ORD2069,2024-01-31,West,Home & Kitchen,Cookware Set,5,3776.12,18880.6,3709.77,Credit Card
+ORD1514,2024-01-31,North,Clothing,Jeans,4,1231.98,4927.92,1039.79,Net Banking
+ORD2198,2024-02-01,West,Furniture,Desk,4,8188.94,32755.76,8844.28,Debit Card
+ORD1937,2024-02-04,West,Furniture,Lamp,7,1185.82,8300.74,1887.84,Net Banking
+ORD2195,2024-02-04,North,Clothing,Jeans,3,1414.89,4244.67,1184.61,Net Banking
+ORD1490,2024-02-05,West,Home & Kitchen,Water Bottle,1,437.08,437.08,85.93,Debit Card
+ORD1289,2024-02-05,North,Electronics,Headphones,4,1612.94,6451.76,597.86,UPI
+ORD1058,2024-02-06,West,Home & Kitchen,Cookware Set,2,3271.09,6542.18,1208.67,UPI
+ORD1473,2024-02-07,North,Furniture,Lamp,7,1092.62,7648.34,1967.67,Cash
+ORD1147,2024-02-07,West,Home & Kitchen,Cookware Set,1,3003.83,3003.83,471.3,UPI
+ORD1347,2024-02-07,East,Clothing,Sneakers,7,3439.72,24078.04,3166.8,Net Banking
+ORD1059,2024-02-07,West,Electronics,Mouse,1,732.84,732.84,73.15,Net Banking
+ORD1883,2024-02-08,East,Clothing,Jeans,5,1501.85,7509.25,827.0,Credit Card
+ORD2042,2024-02-08,East,Furniture,Office Chair,7,6999.59,48997.13,4634.75,UPI
+ORD1232,2024-02-08,West,Clothing,T-Shirt,4,467.59,1870.36,312.84,Cash
+ORD1989,2024-02-08,West,Clothing,Sneakers,3,3291.41,9874.23,2732.83,Debit Card
+ORD2028,2024-02-10,South,Home & Kitchen,Water Bottle,4,387.88,1551.52,194.68,Net Banking
+ORD1796,2024-02-10,West,Furniture,Office Chair,7,5529.28,38704.96,6916.45,Cash
+ORD2190,2024-02-11,West,Clothing,Jeans,2,1470.32,2940.64,451.9,Cash
+ORD1866,2024-02-12,North,Home & Kitchen,Water Bottle,3,482.6,1447.8,359.07,Net Banking
+ORD2122,2024-02-12,South,Clothing,Jacket,1,2882.28,2882.28,477.97,Cash
+ORD1319,2024-02-12,North,Electronics,Headphones,6,2042.62,12255.72,1967.97,Net Banking
+ORD1598,2024-02-14,North,Furniture,Office Chair,4,6290.93,25163.72,2820.04,Cash
+ORD1449,2024-02-14,East,Clothing,Jeans,6,1344.93,8069.58,1056.39,Credit Card
+ORD1662,2024-02-15,South,Clothing,T-Shirt,7,471.71,3301.97,660.14,UPI
+ORD2051,2024-02-15,South,Electronics,Keyboard,5,1112.92,5564.6,1339.99,Cash
+ORD2095,2024-02-16,West,Clothing,Jacket,5,3173.36,15866.8,1928.55,Cash
+ORD1281,2024-02-16,West,Home & Kitchen,Cookware Set,7,3878.13,27146.91,3858.41,UPI
+ORD2111,2024-02-17,North,Home & Kitchen,Cookware Set,7,3247.23,22730.61,2619.01,Cash
+ORD1607,2024-02-17,North,Clothing,Sneakers,3,2963.74,8891.22,1120.48,Net Banking
+ORD1859,2024-02-17,East,Electronics,Headphones,2,1570.46,3140.92,621.83,Net Banking
+ORD2145,2024-02-17,West,Furniture,Lamp,3,957.62,2872.86,740.52,Net Banking
+ORD1297,2024-02-18,East,Home & Kitchen,Cookware Set,7,3494.82,24463.74,3072.49,Cash
+ORD1465,2024-02-18,South,Home & Kitchen,Mixer,7,2524.55,17671.85,1697.48,Credit Card
+ORD1440,2024-02-19,North,Electronics,Mouse,1,652.39,652.39,85.93,Cash
+ORD1871,2024-02-19,South,Furniture,Office Chair,7,6490.07,45430.49,4106.48,Net Banking
+ORD2121,2024-02-19,East,Home & Kitchen,Water Bottle,3,503.63,1510.89,395.98,Debit Card
+ORD1469,2024-02-20,North,Clothing,T-Shirt,5,587.6,2938.0,404.3,Cash
+ORD1486,2024-02-20,South,Home & Kitchen,Water Bottle,1,475.9,475.9,98.19,Cash
+ORD1995,2024-02-21,West,Furniture,Bookshelf,6,4536.54,27219.24,6928.96,Debit Card
+ORD2138,2024-02-21,North,Home & Kitchen,Mixer,6,2362.32,14173.92,3314.8,Net Banking
+ORD1632,2024-02-21,South,Clothing,Jeans,1,1213.9,1213.9,319.5,Credit Card
+ORD1184,2024-02-22,North,Clothing,Sneakers,5,2852.28,14261.4,2009.34,Debit Card
+ORD1968,2024-02-23,West,Furniture,Lamp,7,938.55,6569.85,687.17,UPI
+ORD1680,2024-02-24,South,Home & Kitchen,Toaster,6,1677.8,10066.8,2198.5,Cash
+ORD2163,2024-02-24,South,Home & Kitchen,Water Bottle,6,474.17,2845.02,635.32,Debit Card
+ORD1559,2024-02-24,West,Furniture,Lamp,5,1179.14,5895.7,1637.17,Net Banking
+ORD1362,2024-02-24,South,Furniture,Bookshelf,5,4723.45,23617.25,3821.44,UPI
+ORD2073,2024-02-26,South,Clothing,Jacket,1,2499.44,2499.44,649.95,Net Banking
+ORD1463,2024-02-27,West,Furniture,Lamp,6,1061.95,6371.7,740.02,Credit Card
+ORD1314,2024-02-29,South,Clothing,Jeans,6,1196.64,7179.84,1259.63,Debit Card
+ORD1620,2024-03-02,North,Home & Kitchen,Mixer,2,2514.42,5028.84,661.48,UPI
+ORD2078,2024-03-03,South,Electronics,Mouse,5,589.7,2948.5,504.51,Net Banking
+ORD1942,2024-03-04,North,Home & Kitchen,Cookware Set,6,3326.45,19958.7,2264.74,Credit Card
+ORD1686,2024-03-04,South,Clothing,Jacket,5,3117.92,15589.6,4129.03,Net Banking
+ORD1520,2024-03-05,East,Furniture,Lamp,4,1069.26,4277.04,1148.39,Net Banking
+ORD2031,2024-03-05,North,Electronics,Monitor,2,9425.71,18851.42,2327.52,UPI
+ORD1286,2024-03-06,East,Electronics,Keyboard,1,1047.88,1047.88,247.27,Debit Card
+ORD1430,2024-03-09,North,Electronics,Mouse,4,746.38,2985.52,698.67,UPI
+ORD1577,2024-03-09,South,Electronics,Headphones,2,1826.82,3653.64,532.76,Debit Card
+ORD1342,2024-03-09,North,Electronics,Mouse,2,632.91,1265.82,322.92,Credit Card
+ORD1800,2024-03-10,North,Electronics,Headphones,5,1774.72,8873.6,1312.69,UPI
+ORD1260,2024-03-10,West,Electronics,Keyboard,4,1079.78,4319.12,970.17,Credit Card
+ORD1068,2024-03-10,East,Home & Kitchen,Water Bottle,5,480.47,2402.35,232.78,Net Banking
+ORD1634,2024-03-11,West,Electronics,Monitor,2,8612.4,17224.8,1642.0,Cash
+ORD2141,2024-03-12,East,Clothing,Sneakers,1,2780.75,2780.75,644.36,Debit Card
+ORD1329,2024-03-12,North,Electronics,Mouse,7,643.81,4506.67,541.31,UPI
+ORD1611,2024-03-12,East,Electronics,Mouse,4,678.95,2715.8,642.47,Cash
+ORD1432,2024-03-12,West,Furniture,Lamp,3,1026.05,3078.15,501.23,UPI
+ORD1652,2024-03-15,North,Clothing,Sneakers,1,3016.4,3016.4,582.36,UPI
+ORD1557,2024-03-16,South,Clothing,T-Shirt,6,572.74,3436.44,516.44,Credit Card
+ORD1838,2024-03-17,West,Home & Kitchen,Toaster,5,1691.33,8456.65,794.27,Debit Card
+ORD2183,2024-03-17,East,Furniture,Lamp,4,1109.57,4438.28,597.01,Credit Card
+ORD2139,2024-03-18,North,Clothing,Jacket,1,2828.91,2828.91,710.4,Cash
+ORD1251,2024-03-19,South,Furniture,Office Chair,6,5484.51,32907.06,6710.21,UPI
+ORD1978,2024-03-20,East,Electronics,Mouse,6,688.03,4128.18,655.42,Net Banking
+ORD1706,2024-03-20,West,Home & Kitchen,Cookware Set,5,3046.6,15233.0,3770.52,Debit Card
+ORD1405,2024-03-20,South,Clothing,Jacket,6,2391.57,14349.42,1860.53,Debit Card
+ORD2093,2024-03-21,South,Furniture,Bookshelf,5,4232.95,21164.75,4825.32,UPI
+ORD1304,2024-03-21,South,Furniture,Desk,4,9662.92,38651.68,4285.88,UPI
+ORD1149,2024-03-22,North,Electronics,Headphones,3,1995.89,5987.67,480.49,Debit Card
+ORD1647,2024-03-22,East,Electronics,Keyboard,2,1206.59,2413.18,241.29,UPI
+ORD1936,2024-03-22,West,Furniture,Office Chair,1,5516.24,5516.24,526.86,Net Banking
+ORD1225,2024-03-22,North,Electronics,Monitor,4,10447.71,41790.84,4817.28,Debit Card
+ORD1444,2024-03-24,South,Home & Kitchen,Mixer,7,2935.11,20545.77,5537.06,Credit Card
+ORD1617,2024-03-24,West,Electronics,Headphones,2,1886.03,3772.06,890.9,Cash
+ORD1671,2024-03-25,North,Home & Kitchen,Mixer,4,2240.2,8960.8,1306.38,Debit Card
+ORD1222,2024-03-25,South,Furniture,Lamp,5,1063.72,5318.6,1487.73,UPI
+ORD2180,2024-03-26,West,Furniture,Lamp,3,1212.46,3637.38,675.95,UPI
+ORD1840,2024-03-26,West,Home & Kitchen,Water Bottle,7,501.92,3513.44,404.05,UPI
+ORD1875,2024-03-27,West,Electronics,Keyboard,7,1204.34,8430.38,953.7,Debit Card
+ORD1237,2024-03-27,North,Furniture,Lamp,7,963.37,6743.59,777.25,UPI
+ORD1073,2024-03-28,South,Electronics,Mouse,6,575.34,3452.04,336.72,Cash
+ORD1079,2024-03-30,East,Home & Kitchen,Water Bottle,1,461.91,461.91,100.34,UPI
+ORD2140,2024-03-31,East,Electronics,Keyboard,2,1344.25,2688.5,674.32,UPI
+ORD1869,2024-04-01,East,Home & Kitchen,Mixer,1,2653.47,2653.47,336.62,Cash
+ORD1088,2024-04-01,East,Clothing,T-Shirt,1,550.75,550.75,126.14,Cash
+ORD1307,2024-04-03,North,Electronics,Keyboard,3,1218.09,3654.27,807.61,UPI
+ORD1837,2024-04-03,South,Electronics,Monitor,6,10068.36,60410.16,10684.33,Net Banking
+ORD1378,2024-04-03,West,Clothing,Jeans,4,1269.26,5077.04,1269.79,Debit Card
+ORD1211,2024-04-04,South,Home & Kitchen,Water Bottle,2,419.65,839.3,90.42,Credit Card
+ORD1008,2024-04-04,East,Home & Kitchen,Mixer,4,2581.05,10324.2,1294.47,Cash
+ORD1793,2024-04-04,West,Clothing,Jeans,4,1481.82,5927.28,798.82,Credit Card
+ORD1044,2024-04-05,North,Electronics,Monitor,6,8427.7,50566.2,13425.96,Credit Card
+ORD1721,2024-04-05,South,Furniture,Desk,2,8503.08,17006.16,2108.93,Net Banking
+ORD1421,2024-04-05,North,Furniture,Bookshelf,3,5242.0,15726.0,4204.84,Cash
+ORD1042,2024-04-06,South,Electronics,Headphones,2,1895.94,3791.88,395.75,Debit Card
+ORD1683,2024-04-07,South,Home & Kitchen,Water Bottle,7,451.51,3160.57,287.22,Credit Card
+ORD1061,2024-04-08,West,Furniture,Lamp,6,1111.9,6671.4,1219.83,Net Banking
+ORD1924,2024-04-09,East,Furniture,Desk,5,8625.76,43128.8,7302.54,Debit Card
+ORD1448,2024-04-09,West,Clothing,Sneakers,4,3027.35,12109.4,1860.84,Debit Card
+ORD1763,2024-04-10,East,Home & Kitchen,Water Bottle,6,458.65,2751.9,254.05,Debit Card
+ORD2046,2024-04-10,North,Home & Kitchen,Cookware Set,7,2894.54,20261.78,2402.94,Credit Card
+ORD1970,2024-04-10,East,Electronics,Keyboard,5,1256.13,6280.65,674.04,Cash
+ORD1224,2024-04-10,South,Furniture,Office Chair,7,6740.77,47185.39,6328.81,Net Banking
+ORD1715,2024-04-12,South,Electronics,Mouse,7,612.38,4286.66,725.07,Credit Card
+ORD1321,2024-04-12,South,Home & Kitchen,Toaster,6,2001.29,12007.74,2916.62,Credit Card
+ORD1352,2024-04-13,East,Home & Kitchen,Water Bottle,1,513.77,513.77,133.88,Net Banking
+ORD1084,2024-04-14,North,Electronics,Headphones,4,1949.45,7797.8,932.94,Net Banking
+ORD1496,2024-04-14,West,Clothing,T-Shirt,6,499.35,2996.1,463.43,Net Banking
+ORD2152,2024-04-14,North,Clothing,Jacket,2,2794.3,5588.6,714.99,UPI
+ORD1722,2024-04-14,South,Home & Kitchen,Mixer,4,2402.25,9609.0,1151.08,Credit Card
+ORD1795,2024-04-15,East,Furniture,Lamp,5,1107.22,5536.1,660.99,UPI
+ORD1504,2024-04-16,West,Clothing,Sneakers,3,2937.63,8812.89,1672.01,Credit Card
+ORD1093,2024-04-16,South,Home & Kitchen,Water Bottle,4,510.21,2040.84,286.27,Debit Card
+ORD1892,2024-04-18,East,Electronics,Keyboard,5,1230.26,6151.3,547.39,Net Banking
+ORD1583,2024-04-19,North,Furniture,Bookshelf,7,4848.08,33936.56,7286.27,Debit Card
+ORD1851,2024-04-19,North,Clothing,Jeans,2,1268.44,2536.88,472.24,Net Banking
+ORD1153,2024-04-19,North,Home & Kitchen,Water Bottle,2,388.9,777.8,83.72,Net Banking
+ORD1111,2024-04-20,West,Clothing,Jeans,7,1265.99,8861.93,2316.69,UPI
+ORD2009,2024-04-20,South,Electronics,Headphones,2,1700.77,3401.54,542.85,Credit Card
+ORD1089,2024-04-23,North,Electronics,Mouse,4,695.75,2783.0,330.09,Credit Card
+ORD2193,2024-04-23,West,Home & Kitchen,Mixer,1,2598.1,2598.1,369.14,Cash
+ORD1592,2024-04-24,East,Electronics,Keyboard,5,1024.25,5121.25,663.66,Net Banking
+ORD1732,2024-04-25,East,Home & Kitchen,Mixer,4,2535.3,10141.2,2595.07,UPI
+ORD1993,2024-04-26,North,Electronics,Headphones,5,1792.63,8963.15,1153.91,Credit Card
+ORD1624,2024-04-26,West,Clothing,Jacket,2,2945.6,5891.2,790.14,Credit Card
+ORD1985,2024-04-27,East,Home & Kitchen,Cookware Set,5,3171.28,15856.4,4058.53,Debit Card
+ORD1186,2024-04-27,East,Electronics,Keyboard,4,1326.7,5306.8,1044.62,Cash
+ORD2013,2024-04-27,North,Furniture,Office Chair,6,5831.82,34990.92,3813.41,Net Banking
+ORD1489,2024-04-27,South,Clothing,Sneakers,4,2914.31,11657.24,2190.25,Debit Card
+ORD2136,2024-04-30,South,Furniture,Lamp,5,1125.76,5628.8,1299.61,Credit Card
+ORD2022,2024-04-30,East,Electronics,Keyboard,7,1123.71,7865.97,1431.59,Net Banking
+ORD1894,2024-05-01,West,Home & Kitchen,Mixer,5,2723.65,13618.25,3791.04,Credit Card
+ORD2000,2024-05-03,East,Clothing,T-Shirt,7,545.24,3816.68,574.94,Cash
+ORD1353,2024-05-03,North,Home & Kitchen,Cookware Set,6,3106.01,18636.06,1826.34,UPI
+ORD2102,2024-05-03,North,Furniture,Desk,1,8245.06,8245.06,1955.67,Debit Card
+ORD1254,2024-05-04,East,Home & Kitchen,Toaster,7,2172.82,15209.74,2733.61,Debit Card
+ORD1071,2024-05-05,South,Furniture,Bookshelf,2,4893.53,9787.06,1903.45,Debit Card
+ORD1737,2024-05-05,North,Electronics,Monitor,1,9288.28,9288.28,1647.83,UPI
+ORD2041,2024-05-05,South,Home & Kitchen,Cookware Set,5,3063.63,15318.15,2632.2,UPI
+ORD1629,2024-05-06,South,Electronics,Keyboard,5,1378.57,6892.85,639.19,Net Banking
+ORD1803,2024-05-06,South,Clothing,Jeans,7,1580.5,11063.5,980.23,Debit Card
+ORD1055,2024-05-07,East,Furniture,Office Chair,2,5369.29,10738.58,2128.7,Cash
+ORD1464,2024-05-07,East,Electronics,Keyboard,2,1295.07,2590.14,464.3,Net Banking
+ORD2104,2024-05-08,East,Electronics,Mouse,5,590.08,2950.4,321.94,Debit Card
+ORD2027,2024-05-08,South,Electronics,Keyboard,7,1099.02,7693.14,1350.53,Net Banking
+ORD1118,2024-05-09,South,Furniture,Bookshelf,3,4567.95,13703.85,1621.45,UPI
+ORD1383,2024-05-10,East,Electronics,Headphones,4,2018.11,8072.44,1532.95,UPI
+ORD2092,2024-05-10,North,Furniture,Bookshelf,2,5010.16,10020.32,1186.25,UPI
+ORD1966,2024-05-10,West,Clothing,Jeans,6,1363.87,8183.22,1942.4,Net Banking
+ORD1885,2024-05-11,South,Clothing,Jeans,5,1447.71,7238.55,909.79,Debit Card
+ORD1880,2024-05-11,West,Furniture,Desk,5,9154.12,45770.6,5098.95,Cash
+ORD2127,2024-05-11,West,Electronics,Keyboard,6,1171.46,7028.76,662.29,UPI
+ORD1057,2024-05-12,East,Furniture,Office Chair,4,5710.35,22841.4,2966.58,Debit Card
+ORD1548,2024-05-12,North,Furniture,Desk,6,8575.54,51453.24,11388.62,Debit Card
+ORD2150,2024-05-13,North,Furniture,Office Chair,1,7044.4,7044.4,1928.26,Net Banking
+ORD2048,2024-05-14,East,Furniture,Bookshelf,6,4235.07,25410.42,4256.81,Debit Card
+ORD1789,2024-05-15,West,Clothing,T-Shirt,7,499.0,3493.0,704.4,UPI
+ORD1886,2024-05-16,South,Clothing,Jeans,4,1248.0,4992.0,635.84,UPI
+ORD1154,2024-05-17,East,Electronics,Headphones,7,1546.89,10828.23,1105.84,Cash
+ORD1689,2024-05-17,North,Clothing,Jeans,6,1206.98,7241.88,1107.08,Net Banking
+ORD1295,2024-05-17,East,Furniture,Lamp,6,970.41,5822.46,1045.3,Debit Card
+ORD1960,2024-05-17,East,Electronics,Headphones,7,1788.78,12521.46,3111.96,Cash
+ORD1340,2024-05-17,North,Clothing,Jacket,6,3048.0,18288.0,4976.63,Cash
+ORD1457,2024-05-17,South,Clothing,Jeans,1,1332.39,1332.39,294.13,Credit Card
+ORD1268,2024-05-17,East,Home & Kitchen,Toaster,6,1953.74,11722.44,2996.6,Credit Card
+ORD1654,2024-05-17,South,Electronics,Headphones,4,1942.24,7768.96,2100.02,UPI
+ORD1842,2024-05-18,East,Home & Kitchen,Toaster,2,1650.13,3300.26,560.26,Credit Card
+ORD1749,2024-05-18,North,Furniture,Office Chair,4,6863.08,27452.32,5000.48,UPI
+ORD2036,2024-05-20,West,Home & Kitchen,Mixer,2,2213.34,4426.68,800.53,Debit Card
+ORD1320,2024-05-20,West,Electronics,Monitor,5,8575.07,42875.35,10392.88,Credit Card
+ORD1256,2024-05-21,North,Furniture,Desk,2,7488.37,14976.74,3792.54,Debit Card
+ORD1805,2024-05-21,East,Home & Kitchen,Mixer,7,2455.61,17189.27,4477.36,Cash
+ORD1621,2024-05-22,South,Home & Kitchen,Toaster,2,2161.85,4323.7,1003.82,Cash
+ORD1210,2024-05-24,West,Home & Kitchen,Cookware Set,6,3683.71,22102.26,5572.56,Credit Card
+ORD1485,2024-05-24,North,Home & Kitchen,Mixer,1,2806.95,2806.95,278.97,Net Banking
+ORD1524,2024-05-24,West,Electronics,Keyboard,3,1329.92,3989.76,975.95,Net Banking
+ORD1303,2024-05-25,North,Clothing,T-Shirt,3,570.93,1712.79,393.01,Net Banking
+ORD1171,2024-05-25,North,Clothing,T-Shirt,5,609.23,3046.15,799.66,Credit Card
+ORD1417,2024-05-26,East,Clothing,Jeans,4,1475.61,5902.44,686.24,Cash
+ORD1137,2024-05-27,West,Electronics,Headphones,3,1539.54,4618.62,788.2,Cash
+ORD2081,2024-05-27,North,Furniture,Bookshelf,2,4633.26,9266.52,1012.9,Debit Card
+ORD1390,2024-05-27,South,Furniture,Lamp,4,1241.76,4967.04,415.11,Net Banking
+ORD1023,2024-05-27,East,Electronics,Keyboard,5,1130.14,5650.7,1106.66,UPI
+ORD1351,2024-05-27,North,Electronics,Monitor,3,10605.97,31817.91,7711.09,Credit Card
+ORD1067,2024-05-27,West,Electronics,Monitor,1,10055.17,10055.17,2535.35,UPI
+ORD1775,2024-05-28,East,Electronics,Keyboard,6,1060.15,6360.9,661.38,Net Banking
+ORD1550,2024-05-30,West,Clothing,Sneakers,2,2899.2,5798.4,1040.26,UPI
+ORD1618,2024-05-30,West,Furniture,Desk,7,8381.72,58672.04,11110.3,Net Banking
+ORD1148,2024-05-31,North,Home & Kitchen,Water Bottle,4,423.28,1693.12,268.91,Debit Card
+ORD1587,2024-05-31,West,Furniture,Bookshelf,5,4890.92,24454.6,6269.71,Cash
+ORD1248,2024-05-31,North,Home & Kitchen,Mixer,3,2539.73,7619.19,877.94,UPI
+ORD1761,2024-05-31,South,Electronics,Headphones,2,1698.69,3397.38,392.88,UPI
+ORD1961,2024-06-01,South,Furniture,Desk,2,7342.47,14684.94,2533.53,Net Banking
+ORD1466,2024-06-01,South,Clothing,Sneakers,3,2910.19,8730.57,1700.09,Debit Card
+ORD1731,2024-06-02,West,Home & Kitchen,Cookware Set,7,3205.43,22438.01,2706.7,Credit Card
+ORD2096,2024-06-02,East,Electronics,Headphones,7,1773.51,12414.57,2416.11,Net Banking
+ORD1790,2024-06-02,West,Electronics,Mouse,3,570.27,1710.81,436.51,Credit Card
+ORD1734,2024-06-03,North,Clothing,Jeans,3,1244.01,3732.03,582.2,Debit Card
+ORD1245,2024-06-04,West,Clothing,T-Shirt,1,615.09,615.09,128.71,UPI
+ORD1274,2024-06-05,South,Home & Kitchen,Water Bottle,7,401.35,2809.45,330.66,Credit Card
+ORD1986,2024-06-06,South,Electronics,Keyboard,6,1194.59,7167.54,1600.75,Credit Card
+ORD1220,2024-06-08,East,Clothing,Jeans,3,1532.74,4598.22,1159.28,UPI
+ORD1097,2024-06-08,West,Electronics,Keyboard,6,1231.79,7390.74,1059.89,UPI
+ORD1288,2024-06-08,West,Clothing,Sneakers,6,3215.13,19290.78,5155.18,Net Banking
+ORD1798,2024-06-09,South,Electronics,Headphones,4,1782.05,7128.2,1982.27,Net Banking
+ORD1345,2024-06-09,East,Home & Kitchen,Mixer,4,2765.3,11061.2,2131.54,Debit Card
+ORD1240,2024-06-10,South,Clothing,T-Shirt,5,575.75,2878.75,396.74,Cash
+ORD1980,2024-06-10,East,Electronics,Keyboard,1,1202.29,1202.29,309.9,Cash
+ORD1589,2024-06-11,East,Electronics,Mouse,6,711.4,4268.4,485.44,Credit Card
+ORD1976,2024-06-11,West,Clothing,Jacket,6,2951.56,17709.36,2789.23,Credit Card
+ORD1997,2024-06-12,North,Electronics,Mouse,6,613.09,3678.54,412.45,Credit Card
+ORD1372,2024-06-12,East,Clothing,Sneakers,6,2995.42,17972.52,2337.98,Credit Card
+ORD2177,2024-06-12,South,Electronics,Keyboard,2,1302.67,2605.34,708.56,Debit Card
+ORD1332,2024-06-13,South,Furniture,Desk,7,9384.01,65688.07,10499.52,UPI
+ORD1949,2024-06-13,East,Furniture,Office Chair,1,6719.2,6719.2,921.77,UPI
+ORD1292,2024-06-14,West,Electronics,Headphones,4,1766.43,7065.72,1901.66,Credit Card
+ORD1708,2024-06-15,North,Clothing,Sneakers,5,3288.49,16442.45,1823.29,Credit Card
+ORD2010,2024-06-16,East,Electronics,Mouse,5,714.47,3572.35,399.47,Net Banking
+ORD1349,2024-06-17,South,Home & Kitchen,Mixer,6,2231.2,13387.2,3637.34,Cash
+ORD1570,2024-06-18,East,Clothing,Jacket,7,2433.94,17037.58,3978.3,Credit Card
+ORD1497,2024-06-20,North,Clothing,Jacket,7,2468.83,17281.81,2551.85,Net Banking
+ORD1964,2024-06-21,West,Electronics,Headphones,2,1800.33,3600.66,677.34,Debit Card
+ORD1477,2024-06-22,North,Home & Kitchen,Toaster,1,1700.84,1700.84,139.0,UPI
+ORD1484,2024-06-22,West,Clothing,T-Shirt,3,554.56,1663.68,155.51,Net Banking
+ORD1538,2024-06-23,South,Home & Kitchen,Water Bottle,3,473.14,1419.42,185.98,Debit Card
+ORD1086,2024-06-23,East,Home & Kitchen,Toaster,7,2099.16,14694.12,1343.72,Net Banking
+ORD1309,2024-06-24,North,Clothing,Sneakers,2,3066.38,6132.76,706.93,Debit Card
+ORD2188,2024-06-24,West,Electronics,Monitor,1,9197.25,9197.25,1941.74,Net Banking
+ORD1039,2024-06-25,West,Electronics,Mouse,7,576.44,4035.08,993.53,UPI
+ORD1310,2024-06-25,North,Clothing,Jeans,6,1505.75,9034.5,1289.85,Credit Card
+ORD1810,2024-06-25,North,Furniture,Desk,5,7900.95,39504.75,6057.85,Cash
+ORD1913,2024-06-26,North,Furniture,Lamp,7,1025.5,7178.5,1742.26,UPI
+ORD1741,2024-06-27,East,Furniture,Lamp,1,1124.44,1124.44,243.85,UPI
+ORD1113,2024-06-27,East,Electronics,Headphones,2,1985.54,3971.08,824.07,Cash
+ORD1584,2024-06-27,South,Clothing,T-Shirt,6,608.47,3650.82,317.24,Cash
+ORD1975,2024-06-27,East,Clothing,Jeans,4,1482.27,5929.08,1167.4,Debit Card
+ORD1939,2024-06-27,South,Electronics,Keyboard,6,1281.73,7690.38,1929.56,Credit Card
+ORD2043,2024-06-28,South,Home & Kitchen,Cookware Set,7,3871.95,27103.65,7106.5,Debit Card
+ORD1943,2024-06-28,South,Clothing,Sneakers,4,3307.42,13229.68,3442.84,Debit Card
+ORD1146,2024-06-28,South,Clothing,T-Shirt,1,478.31,478.31,81.8,Debit Card
+ORD1543,2024-06-29,North,Home & Kitchen,Toaster,1,1757.31,1757.31,189.61,Net Banking
+ORD1191,2024-06-30,North,Furniture,Bookshelf,6,4432.51,26595.06,2985.32,Net Banking
+ORD2187,2024-06-30,North,Electronics,Mouse,5,612.84,3064.2,397.94,Credit Card
+ORD2105,2024-07-01,North,Furniture,Desk,3,8320.03,24960.09,5359.04,Credit Card
+ORD1750,2024-07-01,East,Electronics,Monitor,2,10572.73,21145.46,3000.84,Credit Card
+ORD1804,2024-07-02,South,Clothing,Jacket,5,2760.33,13801.65,1346.32,Cash
+ORD2063,2024-07-02,East,Clothing,Jeans,7,1335.72,9350.04,1941.45,Credit Card
+ORD1623,2024-07-05,North,Clothing,Jeans,5,1488.69,7443.45,1572.72,Debit Card
+ORD2076,2024-07-05,East,Furniture,Bookshelf,3,5119.07,15357.21,1893.24,Net Banking
+ORD1748,2024-07-05,West,Furniture,Lamp,2,1174.16,2348.32,561.62,Debit Card
+ORD2134,2024-07-06,East,Home & Kitchen,Water Bottle,7,502.9,3520.3,744.31,Net Banking
+ORD1637,2024-07-07,North,Furniture,Lamp,6,1097.2,6583.2,755.46,UPI
+ORD1398,2024-07-07,East,Clothing,Sneakers,1,3385.21,3385.21,939.27,UPI
+ORD1435,2024-07-07,West,Electronics,Keyboard,4,1200.96,4803.84,530.15,Credit Card
+ORD1480,2024-07-07,South,Electronics,Mouse,7,589.45,4126.15,432.36,Debit Card
+ORD1181,2024-07-08,North,Electronics,Keyboard,4,1036.26,4145.04,730.76,Net Banking
+ORD2178,2024-07-09,West,Clothing,T-Shirt,3,493.58,1480.74,368.04,UPI
+ORD1752,2024-07-10,North,Clothing,Jeans,4,1306.82,5227.28,1388.21,UPI
+ORD2128,2024-07-10,North,Clothing,Jacket,4,2977.58,11910.32,1067.42,Debit Card
+ORD1450,2024-07-10,North,Electronics,Headphones,5,1868.55,9342.75,1472.7,Credit Card
+ORD1474,2024-07-11,South,Home & Kitchen,Water Bottle,6,439.01,2634.06,403.84,Debit Card
+ORD1433,2024-07-12,North,Furniture,Desk,4,8226.47,32905.88,5430.15,Net Banking
+ORD1424,2024-07-12,West,Electronics,Mouse,5,560.21,2801.05,284.73,Credit Card
+ORD1413,2024-07-13,East,Furniture,Lamp,7,1101.34,7709.38,756.6,Debit Card
+ORD1606,2024-07-14,East,Clothing,T-Shirt,3,609.35,1828.05,366.49,Credit Card
+ORD1376,2024-07-15,North,Furniture,Lamp,7,1040.88,7286.16,1380.41,Debit Card
+ORD1075,2024-07-16,South,Home & Kitchen,Toaster,5,1822.59,9112.95,1302.13,UPI
+ORD1766,2024-07-16,East,Clothing,Jacket,3,2655.39,7966.17,2127.93,Cash
+ORD1576,2024-07-19,East,Home & Kitchen,Mixer,1,2523.02,2523.02,468.8,UPI
+ORD1965,2024-07-19,West,Clothing,Jacket,4,2938.52,11754.08,2595.38,Debit Card
+ORD1817,2024-07-19,South,Electronics,Keyboard,3,1282.54,3847.62,546.09,Debit Card
+ORD1331,2024-07-19,North,Furniture,Desk,5,7874.56,39372.8,4213.19,Net Banking
+ORD1667,2024-07-20,South,Electronics,Mouse,4,557.61,2230.44,286.69,Credit Card
+ORD1771,2024-07-21,South,Furniture,Desk,4,8160.19,32640.76,5163.51,Cash
+ORD1725,2024-07-21,South,Furniture,Bookshelf,2,4729.32,9458.64,2337.25,Cash
+ORD1895,2024-07-22,West,Electronics,Mouse,7,678.84,4751.88,418.64,Debit Card
+ORD1597,2024-07-22,North,Electronics,Monitor,6,8358.6,50151.6,10093.02,UPI
+ORD1180,2024-07-22,South,Furniture,Lamp,3,1001.69,3005.07,352.05,Debit Card
+ORD1404,2024-07-23,South,Furniture,Bookshelf,2,4126.14,8252.28,1674.2,Credit Card
+ORD1833,2024-07-23,North,Furniture,Bookshelf,5,5318.41,26592.05,4235.37,Cash
+ORD1032,2024-07-24,West,Furniture,Bookshelf,1,5029.57,5029.57,1133.66,Cash
+ORD1814,2024-07-24,West,Electronics,Mouse,5,688.07,3440.35,901.43,UPI
+ORD1979,2024-07-24,East,Clothing,T-Shirt,7,540.45,3783.15,505.97,Cash
+ORD1564,2024-07-25,North,Clothing,Jacket,4,2881.25,11525.0,1923.76,Net Banking
+ORD1082,2024-07-26,East,Electronics,Mouse,5,715.69,3578.45,362.44,Net Banking
+ORD1938,2024-07-27,West,Clothing,Jeans,1,1380.29,1380.29,346.89,Cash
+ORD1400,2024-07-27,East,Home & Kitchen,Toaster,1,1805.98,1805.98,449.94,Debit Card
+ORD1054,2024-07-27,East,Furniture,Office Chair,2,5555.72,11111.44,1145.57,UPI
+ORD1403,2024-07-28,East,Electronics,Headphones,4,1605.49,6421.96,1080.27,Debit Card
+ORD1981,2024-07-29,North,Furniture,Desk,5,7683.71,38418.55,9822.72,Cash
+ORD1330,2024-07-30,East,Clothing,Jeans,2,1524.35,3048.7,797.3,Net Banking
+ORD2175,2024-07-30,North,Furniture,Bookshelf,4,4251.98,17007.92,1887.77,UPI
+ORD1112,2024-08-01,East,Furniture,Office Chair,2,6181.77,12363.54,2439.19,Debit Card
+ORD2049,2024-08-02,West,Clothing,T-Shirt,7,517.98,3625.86,479.55,Debit Card
+ORD1974,2024-08-02,West,Home & Kitchen,Mixer,5,2395.53,11977.65,2018.3,Cash
+ORD1016,2024-08-02,East,Home & Kitchen,Cookware Set,7,3565.15,24956.05,4776.75,Cash
+ORD1812,2024-08-02,South,Clothing,Sneakers,2,3635.28,7270.56,1156.19,Net Banking
+ORD2021,2024-08-03,East,Electronics,Monitor,6,8139.98,48839.88,9908.67,Net Banking
+ORD2108,2024-08-05,East,Clothing,Sneakers,4,3302.41,13209.64,2032.67,UPI
+ORD1967,2024-08-06,North,Electronics,Monitor,1,10019.53,10019.53,2284.75,Credit Card
+ORD1740,2024-08-06,North,Home & Kitchen,Cookware Set,2,2938.33,5876.66,499.26,Debit Card
+ORD1547,2024-08-06,East,Home & Kitchen,Mixer,5,2642.93,13214.65,1940.16,Credit Card
+ORD2167,2024-08-06,East,Clothing,Jacket,7,2659.61,18617.27,3922.15,Debit Card
+ORD1385,2024-08-07,East,Home & Kitchen,Cookware Set,4,3376.78,13507.12,2052.18,Credit Card
+ORD2164,2024-08-07,South,Furniture,Lamp,2,1001.63,2003.26,300.78,Debit Card
+ORD2112,2024-08-09,South,Clothing,Sneakers,7,3039.57,21276.99,4554.83,UPI
+ORD1878,2024-08-09,North,Furniture,Lamp,4,985.9,3943.6,883.48,Debit Card
+ORD1923,2024-08-09,West,Electronics,Mouse,4,684.16,2736.64,474.54,Credit Card
+ORD2057,2024-08-09,West,Home & Kitchen,Toaster,3,2177.11,6531.33,1016.77,UPI
+ORD2106,2024-08-11,West,Home & Kitchen,Toaster,7,1727.96,12095.72,3276.89,Net Banking
+ORD1935,2024-08-12,North,Furniture,Office Chair,4,5334.94,21339.76,2907.53,Cash
+ORD2025,2024-08-12,West,Furniture,Bookshelf,4,4701.58,18806.32,3589.37,Debit Card
+ORD1359,2024-08-12,East,Home & Kitchen,Toaster,2,1738.47,3476.94,757.21,Net Banking
+ORD1780,2024-08-15,East,Home & Kitchen,Water Bottle,6,436.51,2619.06,279.45,UPI
+ORD2125,2024-08-15,West,Furniture,Desk,2,8861.2,17722.4,3596.1,UPI
+ORD2080,2024-08-16,North,Furniture,Desk,3,8055.52,24166.56,5257.86,UPI
+ORD1104,2024-08-17,South,Clothing,T-Shirt,6,590.04,3540.24,293.62,Net Banking
+ORD1808,2024-08-17,North,Electronics,Keyboard,5,1324.86,6624.3,1031.86,Net Banking
+ORD1428,2024-08-17,East,Home & Kitchen,Water Bottle,7,486.98,3408.86,794.1,Net Banking
+ORD1317,2024-08-17,West,Electronics,Mouse,2,630.82,1261.64,168.58,Cash
+ORD1102,2024-08-17,North,Clothing,Sneakers,2,3523.89,7047.78,1260.34,UPI
+ORD1244,2024-08-18,West,Electronics,Monitor,2,9682.67,19365.34,4169.95,UPI
+ORD1889,2024-08-18,East,Clothing,T-Shirt,2,612.36,1224.72,321.36,UPI
+ORD1907,2024-08-19,East,Furniture,Lamp,5,1150.81,5754.05,1014.42,Debit Card
+ORD1161,2024-08-19,North,Clothing,Jacket,6,3127.62,18765.72,3729.99,UPI
+ORD1056,2024-08-20,West,Home & Kitchen,Cookware Set,6,3404.62,20427.72,5209.09,Net Banking
+ORD1661,2024-08-21,North,Electronics,Mouse,4,602.41,2409.64,674.41,Cash
+ORD1958,2024-08-21,North,Home & Kitchen,Toaster,2,2042.27,4084.54,438.54,Cash
+ORD1877,2024-08-21,North,Home & Kitchen,Water Bottle,6,412.89,2477.34,431.85,Net Banking
+ORD1249,2024-08-22,East,Furniture,Lamp,2,1054.05,2108.1,191.95,Credit Card
+ORD1594,2024-08-22,West,Home & Kitchen,Water Bottle,3,420.77,1262.31,245.86,UPI
+ORD1141,2024-08-23,North,Home & Kitchen,Mixer,3,2331.24,6993.72,1782.44,Credit Card
+ORD1151,2024-08-23,West,Furniture,Desk,2,7843.33,15686.66,2760.42,Cash
+ORD1736,2024-08-23,West,Home & Kitchen,Toaster,3,1940.76,5822.28,789.69,UPI
+ORD1588,2024-08-23,East,Home & Kitchen,Cookware Set,6,2977.6,17865.6,2303.33,UPI
+ORD1590,2024-08-25,East,Furniture,Desk,1,9260.79,9260.79,2514.66,Net Banking
+ORD2032,2024-08-25,North,Clothing,T-Shirt,3,564.77,1694.31,289.81,Credit Card
+ORD1759,2024-08-25,North,Electronics,Headphones,5,1542.58,7712.9,853.85,Debit Card
+ORD1370,2024-08-26,South,Clothing,Jacket,2,2918.91,5837.82,948.36,Cash
+ORD1475,2024-08-26,West,Clothing,Jeans,3,1318.3,3954.9,514.81,Credit Card
+ORD1753,2024-08-26,West,Electronics,Mouse,4,569.74,2278.96,295.67,UPI
+ORD2054,2024-08-27,North,Clothing,T-Shirt,6,611.03,3666.18,965.64,Debit Card
+ORD1719,2024-08-27,South,Clothing,Sneakers,1,3493.75,3493.75,340.15,UPI
+ORD1723,2024-08-27,West,Clothing,Jacket,3,2896.62,8689.86,2242.43,Cash
+ORD1562,2024-08-28,West,Clothing,T-Shirt,5,588.12,2940.6,343.35,UPI
+ORD1688,2024-08-28,East,Electronics,Monitor,7,8993.67,62955.69,5125.67,Debit Card
+ORD1026,2024-08-29,North,Electronics,Keyboard,2,1072.03,2144.06,215.87,Debit Card
+ORD1358,2024-08-29,West,Home & Kitchen,Toaster,5,2006.05,10030.25,2520.42,UPI
+ORD1152,2024-08-29,South,Clothing,T-Shirt,6,621.01,3726.06,334.28,Debit Card
+ORD1030,2024-08-30,South,Home & Kitchen,Cookware Set,7,3421.09,23947.63,4017.99,UPI
+ORD1742,2024-08-30,West,Electronics,Headphones,5,1891.85,9459.25,1587.33,Cash
+ORD1622,2024-08-30,North,Electronics,Monitor,5,9917.32,49586.6,5818.41,Net Banking
+ORD1625,2024-08-30,North,Furniture,Office Chair,7,5886.13,41202.91,7038.93,UPI
+ORD2169,2024-08-31,North,Clothing,Jeans,7,1303.71,9125.97,1765.7,Debit Card
+ORD1150,2024-08-31,South,Clothing,Jeans,1,1371.16,1371.16,323.75,Net Banking
+ORD1518,2024-09-01,North,Furniture,Desk,7,7648.28,53537.96,9113.13,Debit Card
+ORD1221,2024-09-02,North,Clothing,T-Shirt,1,599.09,599.09,148.48,UPI
+ORD1616,2024-09-03,West,Electronics,Mouse,5,671.64,3358.2,677.56,Credit Card
+ORD1344,2024-09-03,West,Electronics,Mouse,2,670.74,1341.48,283.99,Net Banking
+ORD1426,2024-09-04,East,Clothing,Jeans,7,1327.73,9294.11,910.32,UPI
+ORD1928,2024-09-05,West,Home & Kitchen,Mixer,6,2748.01,16488.06,1898.93,Credit Card
+ORD1198,2024-09-06,North,Home & Kitchen,Toaster,5,1643.56,8217.8,1220.18,Cash
+ORD1208,2024-09-07,South,Electronics,Monitor,3,9238.25,27714.75,4656.36,UPI
+ORD1788,2024-09-07,West,Electronics,Keyboard,4,1253.68,5014.72,900.34,UPI
+ORD1685,2024-09-07,South,Clothing,Sneakers,4,3352.64,13410.56,2152.7,UPI
+ORD2015,2024-09-08,East,Clothing,Jeans,3,1380.16,4140.48,750.03,Net Banking
+ORD1318,2024-09-08,North,Furniture,Lamp,4,1118.81,4475.24,623.22,UPI
+ORD1944,2024-09-09,South,Electronics,Headphones,6,1848.8,11092.8,2011.37,UPI
+ORD1650,2024-09-09,South,Home & Kitchen,Water Bottle,3,490.76,1472.28,376.73,Debit Card
+ORD1673,2024-09-10,North,Home & Kitchen,Cookware Set,2,3486.85,6973.7,1389.76,Credit Card
+ORD1738,2024-09-11,South,Home & Kitchen,Mixer,5,2952.78,14763.9,2997.47,Credit Card
+ORD1346,2024-09-11,West,Clothing,T-Shirt,4,610.24,2440.96,210.36,Credit Card
+ORD1730,2024-09-12,South,Furniture,Lamp,2,1063.48,2126.96,275.26,Net Banking
+ORD1386,2024-09-14,South,Furniture,Office Chair,1,6593.22,6593.22,551.77,Debit Card
+ORD1807,2024-09-16,West,Clothing,Jacket,2,2917.92,5835.84,1104.3,UPI
+ORD1857,2024-09-16,North,Home & Kitchen,Mixer,7,2690.1,18830.7,1995.14,Net Banking
+ORD2082,2024-09-16,East,Clothing,Jacket,4,2517.27,10069.08,1261.67,Net Banking
+ORD1005,2024-09-16,East,Electronics,Mouse,5,741.79,3708.95,959.22,Cash
+ORD1644,2024-09-16,North,Home & Kitchen,Water Bottle,2,384.25,768.5,104.61,Credit Card
+ORD1418,2024-09-16,South,Clothing,Jeans,4,1336.52,5346.08,1194.05,Debit Card
+ORD1843,2024-09-17,East,Home & Kitchen,Water Bottle,2,443.16,886.32,91.02,Debit Card
+ORD2154,2024-09-18,West,Furniture,Desk,7,8796.58,61576.06,9255.61,Cash
+ORD1306,2024-09-18,South,Home & Kitchen,Mixer,6,2583.16,15498.96,1696.91,Credit Card
+ORD1801,2024-09-18,South,Furniture,Bookshelf,2,5306.69,10613.38,1360.59,Debit Card
+ORD1020,2024-09-21,South,Furniture,Bookshelf,5,4206.22,21031.1,2178.85,Net Banking
+ORD1988,2024-09-22,East,Furniture,Office Chair,6,6617.31,39703.86,8192.24,UPI
+ORD2113,2024-09-22,West,Clothing,Sneakers,2,2817.15,5634.3,647.59,Net Banking
+ORD2034,2024-09-24,West,Clothing,Jacket,4,3006.88,12027.52,1260.84,Credit Card
+ORD1724,2024-09-24,South,Furniture,Bookshelf,4,4310.02,17240.08,2484.59,Net Banking
+ORD1994,2024-09-27,East,Clothing,T-Shirt,1,520.01,520.01,44.84,Cash
+ORD1187,2024-09-28,North,Furniture,Desk,6,8257.38,49544.28,11494.42,Cash
+ORD1326,2024-09-28,East,Clothing,Jacket,2,2538.62,5077.24,604.7,Debit Card
+ORD1105,2024-09-29,East,Furniture,Lamp,3,985.69,2957.07,591.91,UPI
+ORD2137,2024-09-29,West,Home & Kitchen,Toaster,4,1713.79,6855.16,1349.16,Debit Card
+ORD1266,2024-09-29,East,Home & Kitchen,Toaster,7,1937.09,13559.63,1817.92,UPI
+ORD1038,2024-09-30,South,Clothing,Jacket,3,2459.35,7378.05,1692.21,Credit Card
+ORD2044,2024-10-01,North,Furniture,Desk,2,7321.56,14643.12,2029.09,UPI
+ORD1467,2024-10-02,East,Home & Kitchen,Water Bottle,2,494.11,988.22,106.45,Debit Card
+ORD1273,2024-10-02,East,Furniture,Bookshelf,1,4970.95,4970.95,437.54,Debit Card
+ORD1397,2024-10-03,East,Home & Kitchen,Toaster,5,2100.48,10502.4,1347.88,Cash
+ORD1064,2024-10-04,West,Furniture,Desk,4,8973.65,35894.6,5002.82,Net Banking
+ORD1539,2024-10-05,South,Electronics,Mouse,3,723.27,2169.81,601.88,Net Banking
+ORD1890,2024-10-05,East,Home & Kitchen,Cookware Set,5,3389.15,16945.75,3235.69,UPI
+ORD1255,2024-10-05,South,Clothing,Sneakers,7,3101.62,21711.34,4276.06,UPI
+ORD1343,2024-10-06,West,Furniture,Lamp,5,1258.39,6291.95,1615.18,Credit Card
+ORD2151,2024-10-06,North,Electronics,Headphones,6,1940.22,11641.32,2684.22,UPI
+ORD1848,2024-10-07,East,Furniture,Office Chair,4,6884.77,27539.08,5160.82,Cash
+ORD1062,2024-10-08,North,Home & Kitchen,Cookware Set,6,3542.35,21254.1,2833.02,UPI
+ORD2117,2024-10-08,East,Clothing,Jacket,4,2652.45,10609.8,2370.14,Cash
+ORD2037,2024-10-08,South,Clothing,Jacket,4,2382.69,9530.76,2047.0,UPI
+ORD1010,2024-10-10,East,Clothing,Sneakers,6,2996.79,17980.74,3892.81,UPI
+ORD2079,2024-10-10,North,Electronics,Monitor,4,10863.36,43453.44,7506.25,Debit Card
+ORD1718,2024-10-12,South,Home & Kitchen,Toaster,7,1891.0,13237.0,3122.23,Credit Card
+ORD1258,2024-10-13,West,Home & Kitchen,Toaster,6,1802.68,10816.08,1841.0,Debit Card
+ORD1110,2024-10-13,North,Furniture,Desk,6,7429.13,44574.78,10299.72,Debit Card
+ORD1239,2024-10-14,West,Electronics,Keyboard,7,1335.03,9345.21,2571.05,Net Banking
+ORD1176,2024-10-15,East,Home & Kitchen,Toaster,5,1796.91,8984.55,1812.62,Debit Card
+ORD1178,2024-10-15,South,Clothing,Jeans,3,1245.07,3735.21,420.49,Cash
+ORD1170,2024-10-15,South,Home & Kitchen,Toaster,5,2004.07,10020.35,1100.98,Net Banking
+ORD1532,2024-10-15,West,Home & Kitchen,Toaster,2,1937.32,3874.64,392.07,Credit Card
+ORD1533,2024-10-16,North,Clothing,Sneakers,5,3098.32,15491.6,2001.46,Debit Card
+ORD1955,2024-10-17,West,Electronics,Monitor,2,8087.54,16175.08,2738.7,UPI
+ORD1238,2024-10-18,West,Electronics,Mouse,1,745.63,745.63,80.11,Cash
+ORD1214,2024-10-19,East,Furniture,Lamp,4,1161.19,4644.76,393.16,Debit Card
+ORD1940,2024-10-19,West,Clothing,Jacket,3,2781.93,8345.79,1543.82,Cash
+ORD1499,2024-10-20,West,Home & Kitchen,Toaster,2,1644.04,3288.08,870.23,Net Banking
+ORD1253,2024-10-20,North,Clothing,T-Shirt,2,520.95,1041.9,281.03,Debit Card
+ORD1328,2024-10-21,West,Electronics,Keyboard,5,1352.4,6762.0,873.48,Cash
+ORD1856,2024-10-22,East,Home & Kitchen,Mixer,4,2878.25,11513.0,1586.73,Cash
+ORD1666,2024-10-24,East,Electronics,Mouse,7,718.01,5026.07,911.2,Credit Card
+ORD1017,2024-10-24,South,Home & Kitchen,Water Bottle,3,492.39,1477.17,167.5,UPI
+ORD1962,2024-10-25,South,Home & Kitchen,Water Bottle,1,462.78,462.78,77.4,Debit Card
+ORD1015,2024-10-25,West,Home & Kitchen,Mixer,2,2875.65,5751.3,729.2,UPI
+ORD1257,2024-10-25,South,Furniture,Desk,5,8325.37,41626.85,8601.35,Net Banking
+ORD1614,2024-10-26,North,Electronics,Keyboard,7,1085.5,7598.5,1719.73,Debit Card
+ORD1574,2024-10-27,North,Home & Kitchen,Mixer,6,2644.41,15866.46,4222.74,UPI
+ORD1902,2024-10-27,North,Clothing,Jeans,6,1268.84,7613.04,1760.6,Credit Card
+ORD1905,2024-10-29,South,Furniture,Office Chair,4,6708.49,26833.96,6711.51,Cash
+ORD1159,2024-10-29,West,Clothing,T-Shirt,4,519.91,2079.64,198.86,UPI
+ORD1436,2024-10-29,East,Furniture,Bookshelf,4,5266.43,21065.72,2766.86,Net Banking
+ORD1952,2024-10-30,West,Electronics,Monitor,4,10894.9,43579.6,4054.78,Net Banking
+ORD1893,2024-10-30,East,Furniture,Desk,5,8059.29,40296.45,11036.02,UPI
+ORD1063,2024-10-31,East,Clothing,Jeans,2,1287.68,2575.36,395.32,Credit Card
+ORD1393,2024-11-01,East,Home & Kitchen,Water Bottle,4,459.7,1838.8,203.58,Cash
+ORD1503,2024-11-02,East,Home & Kitchen,Cookware Set,5,3011.84,15059.2,1496.14,Credit Card
+ORD1047,2024-11-02,North,Furniture,Office Chair,6,7067.19,42403.14,8447.07,Net Banking
+ORD1138,2024-11-03,East,Home & Kitchen,Cookware Set,4,3868.39,15473.56,3564.99,Debit Card
+ORD1531,2024-11-03,North,Electronics,Mouse,2,711.21,1422.42,325.61,Debit Card
+ORD2011,2024-11-04,East,Home & Kitchen,Mixer,7,2645.68,18519.76,1927.11,Net Banking
+ORD1223,2024-11-05,South,Home & Kitchen,Mixer,1,2693.34,2693.34,717.99,Net Banking
+ORD1799,2024-11-05,North,Home & Kitchen,Toaster,4,1660.99,6643.96,961.48,Credit Card
+ORD1854,2024-11-05,North,Furniture,Bookshelf,3,5254.32,15762.96,3761.29,Cash
+ORD1969,2024-11-06,South,Electronics,Mouse,4,606.11,2424.44,402.01,Credit Card
+ORD1270,2024-11-06,North,Furniture,Bookshelf,7,4612.78,32289.46,5280.1,UPI
+ORD2074,2024-11-08,North,Clothing,Sneakers,2,3472.7,6945.4,1706.1,Credit Card
+ORD1096,2024-11-08,West,Electronics,Keyboard,5,1239.96,6199.8,1282.9,Debit Card
+ORD1764,2024-11-08,West,Clothing,Jeans,7,1307.53,9152.71,1987.66,Net Banking
+ORD1956,2024-11-10,West,Home & Kitchen,Mixer,4,2273.9,9095.6,1229.12,Cash
+ORD1904,2024-11-11,West,Electronics,Keyboard,5,1127.48,5637.4,1311.47,Credit Card
+ORD1571,2024-11-11,East,Furniture,Desk,2,9303.36,18606.72,2682.48,Cash
+ORD1100,2024-11-11,West,Clothing,Jacket,2,2905.85,5811.7,884.14,Debit Card
+ORD1569,2024-11-12,West,Electronics,Mouse,3,637.96,1913.88,247.03,Credit Card
+ORD1145,2024-11-12,East,Home & Kitchen,Water Bottle,7,387.34,2711.38,737.37,UPI
+ORD1429,2024-11-13,West,Clothing,Sneakers,2,3456.2,6912.4,1667.82,Credit Card
+ORD1920,2024-11-13,North,Electronics,Mouse,7,587.95,4115.65,602.09,Credit Card
+ORD1665,2024-11-13,East,Clothing,T-Shirt,7,584.27,4089.89,982.68,Cash
+ORD2006,2024-11-13,East,Clothing,Jacket,6,2650.57,15903.42,3155.25,UPI
+ORD1294,2024-11-13,West,Electronics,Monitor,2,8726.64,17453.28,3916.19,UPI
+ORD1193,2024-11-13,North,Clothing,Jacket,6,2490.67,14944.02,1571.11,Net Banking
+ORD1036,2024-11-14,North,Furniture,Office Chair,3,7115.82,21347.46,5514.81,Cash
+ORD1296,2024-11-15,East,Electronics,Monitor,7,10910.22,76371.54,13537.32,Debit Card
+ORD1509,2024-11-15,North,Clothing,Jacket,1,2665.36,2665.36,346.4,Debit Card
+ORD1001,2024-11-16,North,Electronics,Mouse,5,719.93,3599.65,790.03,UPI
+ORD1311,2024-11-16,West,Clothing,T-Shirt,1,517.49,517.49,79.62,Credit Card
+ORD2124,2024-11-17,West,Home & Kitchen,Mixer,2,2861.79,5723.58,1151.12,UPI
+ORD1375,2024-11-17,West,Electronics,Keyboard,7,1374.82,9623.74,2665.87,Net Banking
+ORD2026,2024-11-17,East,Furniture,Office Chair,5,5667.7,28338.5,7462.63,Net Banking
+ORD1363,2024-11-18,West,Home & Kitchen,Mixer,3,2789.47,8368.41,1066.24,Net Banking
+ORD1797,2024-11-18,North,Clothing,T-Shirt,5,563.41,2817.05,357.33,Credit Card
+ORD2040,2024-11-19,North,Electronics,Mouse,5,619.68,3098.4,714.68,Debit Card
+ORD2087,2024-11-19,South,Electronics,Keyboard,1,1256.89,1256.89,207.87,Cash
+ORD1613,2024-11-19,South,Electronics,Monitor,6,8771.76,52630.56,13502.99,Credit Card
+ORD1382,2024-11-19,East,Electronics,Keyboard,5,1045.85,5229.25,1257.9,Net Banking
+ORD1950,2024-11-19,West,Electronics,Headphones,4,1863.25,7453.0,1891.4,UPI
+ORD1941,2024-11-20,South,Clothing,Sneakers,7,3048.62,21340.34,3301.74,UPI
+ORD1860,2024-11-21,South,Clothing,Jeans,2,1437.5,2875.0,536.5,Cash
+ORD1554,2024-11-21,West,Furniture,Lamp,4,1157.86,4631.44,1149.63,Net Banking
+ORD1410,2024-11-21,West,Furniture,Office Chair,3,6287.4,18862.2,2062.56,Credit Card
+ORD2131,2024-11-21,South,Home & Kitchen,Toaster,1,1951.74,1951.74,296.81,Credit Card
+ORD1695,2024-11-22,South,Home & Kitchen,Cookware Set,4,3453.38,13813.52,2236.42,Debit Card
+ORD1927,2024-11-22,East,Clothing,Jeans,2,1326.9,2653.8,356.29,Cash
+ORD1401,2024-11-22,North,Clothing,Sneakers,1,3634.86,3634.86,763.9,UPI
+ORD1535,2024-11-22,South,Clothing,Jacket,4,2714.86,10859.44,1893.63,Debit Card
+ORD1415,2024-11-23,West,Furniture,Lamp,2,1027.23,2054.46,515.86,Credit Card
+ORD1119,2024-11-23,East,Furniture,Lamp,5,1036.49,5182.45,1034.91,UPI
+ORD2059,2024-11-23,West,Furniture,Desk,5,9424.79,47123.95,10067.24,Cash
+ORD1022,2024-11-24,South,Clothing,Jacket,6,2608.68,15652.08,1553.91,Net Banking
+ORD1567,2024-11-25,West,Electronics,Headphones,7,1779.91,12459.37,3056.06,Cash
+ORD1445,2024-11-26,East,Clothing,Jeans,5,1364.79,6823.95,805.29,Net Banking
+ORD1389,2024-11-28,North,Home & Kitchen,Mixer,5,2532.87,12664.35,1460.62,Net Banking
+ORD1443,2024-11-28,West,Furniture,Lamp,6,1222.94,7337.64,1294.91,Net Banking
+ORD1901,2024-11-28,North,Clothing,T-Shirt,5,569.48,2847.4,489.98,UPI
+ORD2191,2024-11-29,East,Home & Kitchen,Cookware Set,2,3357.12,6714.24,598.35,Debit Card
+ORD1201,2024-11-30,West,Home & Kitchen,Mixer,3,2310.64,6931.92,765.74,Cash
+ORD1575,2024-11-30,West,Home & Kitchen,Water Bottle,7,385.24,2696.68,350.32,UPI
+ORD1012,2024-12-01,North,Clothing,Sneakers,4,3265.99,13063.96,1410.38,UPI
+ORD1610,2024-12-02,West,Electronics,Mouse,2,677.79,1355.58,357.51,Credit Card
+ORD1228,2024-12-03,South,Clothing,Jeans,3,1368.41,4105.23,370.64,Cash
+ORD1972,2024-12-04,East,Electronics,Mouse,4,675.4,2701.6,228.7,Credit Card
+ORD1528,2024-12-05,South,Electronics,Keyboard,2,1095.34,2190.68,535.81,UPI
+ORD1196,2024-12-05,East,Home & Kitchen,Water Bottle,1,436.56,436.56,81.36,UPI
+ORD1236,2024-12-05,East,Furniture,Lamp,6,1056.41,6338.46,784.94,Credit Card
+ORD1396,2024-12-05,North,Clothing,T-Shirt,6,623.02,3738.12,847.92,Credit Card
+ORD1996,2024-12-05,South,Clothing,Jeans,1,1277.48,1277.48,309.63,Net Banking
+ORD1265,2024-12-06,West,Electronics,Keyboard,2,1021.97,2043.94,485.09,Credit Card
+ORD1566,2024-12-06,East,Home & Kitchen,Water Bottle,1,412.2,412.2,99.96,Cash
+ORD1983,2024-12-06,West,Home & Kitchen,Mixer,2,2512.17,5024.34,1347.7,Credit Card
+ORD1006,2024-12-07,East,Home & Kitchen,Mixer,3,2244.17,6732.51,746.35,Cash
+ORD1048,2024-12-07,East,Furniture,Lamp,4,1193.97,4775.88,399.11,UPI
+ORD1246,2024-12-09,South,Home & Kitchen,Toaster,1,1886.37,1886.37,503.87,UPI
+ORD1013,2024-12-10,East,Clothing,Jacket,5,2854.8,14274.0,3325.84,Cash
+ORD1536,2024-12-11,North,Electronics,Monitor,1,10405.83,10405.83,2384.28,Credit Card
+ORD1783,2024-12-12,East,Electronics,Monitor,1,10541.48,10541.48,1657.91,Credit Card
+ORD1098,2024-12-12,South,Clothing,Jeans,4,1284.75,5139.0,999.49,Debit Card
+ORD1095,2024-12-12,West,Furniture,Desk,7,7529.0,52703.0,5629.68,Credit Card
+ORD1874,2024-12-13,East,Furniture,Office Chair,3,6365.11,19095.33,2087.59,Debit Card
+ORD1388,2024-12-13,North,Electronics,Headphones,7,1855.84,12990.88,1677.29,UPI
+ORD1855,2024-12-15,North,Furniture,Lamp,4,1201.28,4805.12,1213.27,Credit Card
+ORD1710,2024-12-16,North,Furniture,Desk,3,9769.0,29307.0,3015.37,Net Banking
+ORD1900,2024-12-16,North,Electronics,Keyboard,7,1197.81,8384.67,2106.56,Cash
+ORD1065,2024-12-17,West,Furniture,Lamp,6,1043.36,6260.16,1171.19,Net Banking
+ORD1285,2024-12-19,South,Clothing,Jacket,6,2763.38,16580.28,2607.55,Credit Card
+ORD1656,2024-12-19,West,Furniture,Lamp,2,1111.01,2222.02,321.67,UPI
+ORD2016,2024-12-22,West,Furniture,Office Chair,3,5548.09,16644.27,2496.64,Cash
+ORD1472,2024-12-23,South,Clothing,Sneakers,7,3200.63,22404.41,6224.36,UPI
+ORD2085,2024-12-23,West,Home & Kitchen,Cookware Set,7,3691.15,25838.05,2098.52,Net Banking
+ORD1125,2024-12-23,South,Furniture,Lamp,7,1260.23,8821.61,1526.09,Net Banking
+ORD1402,2024-12-23,North,Clothing,Sneakers,5,2855.97,14279.85,1578.47,Cash
+ORD1045,2024-12-23,East,Home & Kitchen,Cookware Set,1,3566.12,3566.12,966.86,Credit Card
+ORD1029,2024-12-24,East,Clothing,Jeans,5,1583.89,7919.45,1539.11,Debit Card
+ORD1365,2024-12-25,West,Furniture,Lamp,7,1109.46,7766.22,1556.35,Cash
+ORD1561,2024-12-25,East,Clothing,Sneakers,1,2778.85,2778.85,553.47,UPI
+ORD1527,2024-12-28,East,Home & Kitchen,Mixer,5,2902.45,14512.25,2989.96,Debit Card
+ORD1802,2024-12-28,North,Furniture,Office Chair,1,5553.59,5553.59,623.76,Cash
+ORD1702,2024-12-28,South,Electronics,Monitor,6,10383.32,62299.92,13473.89,Credit Card
+ORD1182,2024-12-28,North,Electronics,Monitor,5,8390.47,41952.35,5474.25,Credit Card
+ORD1267,2024-12-29,North,Clothing,Sneakers,2,3235.03,6470.06,1766.86,Net Banking
+ORD1919,2024-12-29,South,Home & Kitchen,Mixer,7,2779.26,19454.82,2345.17,Credit Card
+ORD1511,2024-12-30,South,Furniture,Bookshelf,2,5006.99,10013.98,2703.78,Credit Card
+ORD1712,2024-12-30,South,Electronics,Mouse,7,733.04,5131.28,1049.54,Debit Card
+ORD1794,2024-12-30,North,Clothing,T-Shirt,3,493.6,1480.8,246.43,UPI
+ORD1226,2025-01-01,North,Furniture,Bookshelf,2,5068.07,10136.14,2134.04,Net Banking
+ORD1338,2025-01-02,West,Home & Kitchen,Mixer,3,2604.12,7812.36,1535.35,Credit Card
+ORD1828,2025-01-02,North,Clothing,T-Shirt,1,608.74,608.74,135.05,Cash
+ORD1544,2025-01-02,South,Home & Kitchen,Mixer,3,2982.88,8948.64,737.62,Debit Card
+ORD1414,2025-01-02,West,Electronics,Mouse,6,741.87,4451.22,586.52,Debit Card
+ORD1713,2025-01-03,South,Furniture,Bookshelf,5,5382.49,26912.45,3145.77,Net Banking
+ORD1953,2025-01-03,North,Clothing,Jacket,7,3154.45,22081.15,4006.95,Debit Card
+ORD1918,2025-01-04,North,Furniture,Lamp,1,1236.2,1236.2,258.06,Net Banking
+ORD2101,2025-01-05,South,Home & Kitchen,Mixer,5,2297.92,11489.6,2357.78,Net Banking
+ORD2004,2025-01-05,West,Electronics,Keyboard,6,1195.22,7171.32,1435.48,Debit Card
+ORD2050,2025-01-07,East,Home & Kitchen,Water Bottle,1,409.7,409.7,41.21,Net Banking
+ORD1751,2025-01-08,East,Home & Kitchen,Mixer,6,2561.58,15369.48,3539.01,Debit Card
+ORD1754,2025-01-09,South,Clothing,Sneakers,6,3043.51,18261.06,3878.83,Cash
+ORD1035,2025-01-11,North,Furniture,Desk,5,7877.71,39388.55,10524.96,UPI
+ORD1366,2025-01-11,South,Electronics,Headphones,3,1790.06,5370.18,1419.54,Debit Card
+ORD1407,2025-01-11,East,Electronics,Headphones,5,1716.21,8581.05,1409.49,UPI
+ORD1903,2025-01-11,East,Home & Kitchen,Water Bottle,6,500.95,3005.7,313.8,UPI
+ORD1745,2025-01-11,East,Electronics,Monitor,4,10500.46,42001.84,6983.73,Net Banking
+ORD1682,2025-01-12,East,Home & Kitchen,Toaster,3,1758.48,5275.44,955.88,UPI
+ORD1227,2025-01-12,North,Electronics,Mouse,1,571.06,571.06,128.81,Net Banking
+ORD1784,2025-01-14,West,Electronics,Keyboard,3,1216.15,3648.45,773.81,Debit Card
+ORD2160,2025-01-14,East,Electronics,Monitor,5,10660.7,53303.5,11295.97,Credit Card
+ORD1826,2025-01-14,East,Furniture,Office Chair,1,6161.45,6161.45,1476.82,Net Banking
+ORD1325,2025-01-14,North,Electronics,Headphones,7,1967.37,13771.59,1346.98,Credit Card
+ORD1272,2025-01-15,East,Electronics,Headphones,7,1780.38,12462.66,2717.18,UPI
+ORD1462,2025-01-16,East,Electronics,Keyboard,6,1175.21,7051.26,1407.67,Net Banking
+ORD1668,2025-01-18,West,Electronics,Keyboard,3,1337.93,4013.79,555.78,Debit Card
+ORD1573,2025-01-18,South,Home & Kitchen,Cookware Set,5,3214.08,16070.4,1620.7,Debit Card
+ORD1108,2025-01-18,South,Furniture,Office Chair,6,5574.58,33447.48,3785.63,Net Banking
+ORD1305,2025-01-21,North,Clothing,Jeans,3,1560.79,4682.37,1086.82,Cash
+ORD1829,2025-01-21,East,Furniture,Desk,1,7310.38,7310.38,1144.8,Debit Card
+ORD1951,2025-01-22,West,Home & Kitchen,Mixer,2,2494.0,4988.0,880.42,Net Banking
+ORD1117,2025-01-23,West,Furniture,Desk,6,7492.7,44956.2,7179.98,Net Banking
+ORD2003,2025-01-23,West,Electronics,Headphones,5,1640.36,8201.8,1847.42,UPI
+ORD1541,2025-01-24,East,Home & Kitchen,Water Bottle,5,434.86,2174.3,527.18,Cash
+ORD1423,2025-01-24,South,Electronics,Monitor,6,8582.05,51492.3,10433.47,UPI
+ORD1884,2025-01-25,East,Home & Kitchen,Toaster,7,1622.96,11360.72,913.94,Debit Card
+ORD1280,2025-01-26,East,Home & Kitchen,Mixer,6,2924.28,17545.68,3394.91,Credit Card
+ORD1896,2025-01-27,South,Electronics,Monitor,3,8752.83,26258.49,6451.69,Net Banking
+ORD2103,2025-01-27,South,Clothing,T-Shirt,5,544.73,2723.65,396.08,UPI
+ORD1786,2025-01-27,North,Clothing,Jacket,2,3076.06,6152.12,663.02,Net Banking
+ORD1831,2025-01-28,East,Home & Kitchen,Mixer,4,2551.66,10206.64,1784.09,Debit Card
+ORD2197,2025-01-29,East,Home & Kitchen,Water Bottle,1,494.2,494.2,72.8,Cash
+ORD1818,2025-01-29,East,Home & Kitchen,Toaster,3,1966.7,5900.1,558.44,UPI
+ORD1293,2025-01-30,North,Clothing,Sneakers,1,2895.5,2895.5,417.38,Cash
+ORD1873,2025-01-31,West,Furniture,Office Chair,6,6496.61,38979.66,10749.1,Cash
+ORD1626,2025-01-31,East,Furniture,Office Chair,2,5509.71,11019.42,2399.8,Net Banking
+ORD1945,2025-01-31,West,Clothing,Jeans,2,1302.28,2604.56,527.4,UPI
+ORD1709,2025-02-01,North,Clothing,Sneakers,6,3570.45,21422.7,2678.9,Credit Card
+ORD1284,2025-02-02,North,Home & Kitchen,Toaster,3,1924.79,5774.37,1500.09,Net Banking
+ORD1216,2025-02-02,West,Clothing,Jeans,6,1395.73,8374.38,1728.81,Credit Card
+ORD2192,2025-02-03,South,Electronics,Monitor,6,8289.56,49737.36,10624.46,Credit Card
+ORD1678,2025-02-05,North,Furniture,Bookshelf,7,5440.12,38080.84,6392.04,Credit Card
+ORD2109,2025-02-05,North,Electronics,Mouse,5,669.19,3345.95,669.12,Debit Card
+ORD2012,2025-02-05,East,Furniture,Desk,1,8626.57,8626.57,1729.87,UPI
+ORD2143,2025-02-06,East,Furniture,Lamp,7,1259.39,8815.73,1914.86,UPI
+ORD1865,2025-02-06,West,Furniture,Lamp,7,1139.12,7973.84,731.86,Credit Card
+ORD1392,2025-02-06,North,Electronics,Mouse,2,567.74,1135.48,283.82,Cash
+ORD1241,2025-02-06,South,Electronics,Monitor,6,10436.36,62618.16,13907.9,UPI
+ORD1500,2025-02-07,East,Furniture,Bookshelf,7,4384.91,30694.37,7486.05,Debit Card
+ORD1711,2025-02-08,South,Clothing,Sneakers,5,3050.28,15251.4,2803.9,Credit Card
+ORD1651,2025-02-08,East,Electronics,Mouse,4,605.33,2421.32,430.5,UPI
+ORD1862,2025-02-08,North,Electronics,Headphones,3,1715.9,5147.7,1379.57,Cash
+ORD1167,2025-02-08,East,Furniture,Bookshelf,2,4650.48,9300.96,2004.58,Cash
+ORD1004,2025-02-09,South,Clothing,T-Shirt,1,478.03,478.03,117.37,Cash
+ORD1640,2025-02-09,East,Home & Kitchen,Cookware Set,2,2985.98,5971.96,662.06,Net Banking
+ORD1482,2025-02-10,East,Electronics,Headphones,4,1690.6,6762.4,987.02,Net Banking
+ORD1456,2025-02-10,West,Electronics,Headphones,1,1646.79,1646.79,415.11,Cash
+ORD1109,2025-02-10,East,Home & Kitchen,Toaster,7,2093.27,14652.89,4074.45,UPI
+ORD1687,2025-02-11,East,Furniture,Bookshelf,2,5497.83,10995.66,1424.82,UPI
+ORD1515,2025-02-11,South,Clothing,T-Shirt,5,591.42,2957.1,725.54,Debit Card
+ORD1014,2025-02-12,South,Furniture,Bookshelf,1,4517.69,4517.69,389.26,Debit Card
+ORD1691,2025-02-12,North,Electronics,Monitor,6,8077.83,48466.98,4217.51,Net Banking
+ORD1526,2025-02-13,East,Electronics,Keyboard,5,1143.34,5716.7,787.25,Credit Card
+ORD2045,2025-02-13,South,Clothing,T-Shirt,3,483.8,1451.4,145.99,Debit Card
+ORD1672,2025-02-13,North,Clothing,Jeans,4,1391.86,5567.44,1200.28,Cash
+ORD1144,2025-02-14,South,Clothing,T-Shirt,2,484.31,968.62,203.98,Net Banking
+ORD1264,2025-02-15,North,Home & Kitchen,Water Bottle,7,386.08,2702.56,618.05,Net Banking
+ORD2029,2025-02-15,South,Furniture,Bookshelf,1,4539.32,4539.32,1206.94,Credit Card
+ORD1505,2025-02-15,South,Clothing,T-Shirt,3,528.24,1584.72,325.24,Net Banking
+ORD1649,2025-02-15,North,Furniture,Lamp,7,1238.32,8668.24,1213.42,UPI
+ORD1261,2025-02-15,East,Home & Kitchen,Mixer,6,2799.32,16795.92,2208.4,Net Banking
+ORD1774,2025-02-16,East,Furniture,Desk,2,7881.34,15762.68,3215.94,Debit Card
+ORD1439,2025-02-16,South,Home & Kitchen,Mixer,3,2772.41,8317.23,763.27,Debit Card
+ORD1315,2025-02-19,West,Clothing,Jeans,4,1421.91,5687.64,1406.68,UPI
+ORD1360,2025-02-19,South,Electronics,Keyboard,7,1124.34,7870.38,1502.12,Cash
+ORD2118,2025-02-19,West,Clothing,Sneakers,2,3002.84,6005.68,1068.45,Cash
+ORD1369,2025-02-20,West,Furniture,Office Chair,2,5556.97,11113.94,2980.93,UPI
+ORD1155,2025-02-20,South,Clothing,T-Shirt,1,564.88,564.88,141.16,UPI
+ORD1701,2025-02-21,West,Home & Kitchen,Cookware Set,7,2890.66,20234.62,4228.52,Cash
+ORD2091,2025-02-23,West,Electronics,Headphones,1,1933.65,1933.65,222.2,Net Banking
+ORD1135,2025-02-24,East,Furniture,Office Chair,1,7125.5,7125.5,1568.87,Debit Card
+ORD2056,2025-02-26,East,Home & Kitchen,Toaster,7,2025.22,14176.54,1638.2,Cash
+ORD2017,2025-02-28,West,Home & Kitchen,Mixer,3,2535.03,7605.09,686.86,Net Banking
+ORD2130,2025-02-28,South,Home & Kitchen,Mixer,6,2273.39,13640.34,2276.86,UPI
+ORD2200,2025-02-28,South,Electronics,Keyboard,6,1313.74,7882.44,1988.33,Net Banking
+ORD1043,2025-02-28,North,Home & Kitchen,Water Bottle,6,409.47,2456.82,591.66,Cash
+ORD2172,2025-03-01,West,Furniture,Lamp,6,1104.53,6627.18,1265.06,Credit Card
+ORD2053,2025-03-03,West,Home & Kitchen,Water Bottle,3,403.41,1210.23,311.19,Credit Card
+ORD1247,2025-03-04,North,Clothing,T-Shirt,4,499.76,1999.04,431.6,Credit Card
+ORD1787,2025-03-04,East,Furniture,Bookshelf,6,4814.64,28887.84,2519.16,Debit Card
+ORD1488,2025-03-05,East,Electronics,Mouse,1,682.05,682.05,114.19,Cash
+ORD2179,2025-03-06,East,Electronics,Mouse,6,653.46,3920.76,978.11,UPI
+ORD1824,2025-03-06,East,Clothing,Jeans,7,1553.38,10873.66,1561.42,Debit Card
+ORD1602,2025-03-07,West,Clothing,Sneakers,5,2826.32,14131.6,1355.24,Cash
+ORD1820,2025-03-08,East,Electronics,Keyboard,2,1243.85,2487.7,540.7,Net Banking
+ORD1601,2025-03-10,North,Furniture,Lamp,5,1015.8,5079.0,1163.78,UPI
+ORD2189,2025-03-10,West,Electronics,Monitor,5,8496.03,42480.15,10332.15,UPI
+ORD1165,2025-03-10,West,Furniture,Office Chair,4,5818.24,23272.96,4950.72,Net Banking
+ORD1655,2025-03-10,East,Home & Kitchen,Toaster,3,1980.75,5942.25,1319.09,Cash
+ORD1166,2025-03-11,West,Electronics,Headphones,1,1654.89,1654.89,421.63,Credit Card
+ORD2072,2025-03-11,South,Clothing,Sneakers,5,3120.0,15600.0,2382.85,Net Banking
+ORD1990,2025-03-11,East,Furniture,Lamp,1,1193.42,1193.42,251.95,Cash
+ORD1262,2025-03-12,East,Home & Kitchen,Toaster,2,1996.3,3992.6,361.39,Net Banking
+ORD1977,2025-03-12,East,Furniture,Office Chair,7,6390.96,44736.72,6623.72,Net Banking
+ORD1631,2025-03-13,South,Clothing,T-Shirt,2,525.89,1051.78,110.18,UPI
+ORD1040,2025-03-14,South,Furniture,Office Chair,3,6896.69,20690.07,2468.05,Credit Card
+ORD1203,2025-03-14,East,Clothing,Jacket,5,2777.14,13885.7,3749.31,Credit Card
+ORD1739,2025-03-14,North,Furniture,Office Chair,2,5441.6,10883.2,2051.58,Cash
+ORD1177,2025-03-15,North,Clothing,Jeans,1,1582.86,1582.86,274.67,UPI
+ORD2024,2025-03-15,South,Electronics,Mouse,2,702.01,1404.02,127.42,Debit Card
+ORD1242,2025-03-15,South,Furniture,Office Chair,7,6174.32,43220.24,5706.67,Debit Card
+ORD1846,2025-03-16,South,Furniture,Lamp,5,993.23,4966.15,950.18,Credit Card
+ORD1050,2025-03-16,West,Home & Kitchen,Toaster,6,1850.17,11101.02,1718.85,Debit Card
+ORD2066,2025-03-16,North,Furniture,Office Chair,7,6983.49,48884.43,8190.77,Credit Card
+ORD2052,2025-03-16,East,Furniture,Lamp,7,1074.56,7521.92,1243.58,UPI
+ORD2161,2025-03-18,East,Home & Kitchen,Cookware Set,6,3665.48,21992.88,4241.78,Debit Card
+ORD1492,2025-03-19,West,Home & Kitchen,Water Bottle,1,396.16,396.16,53.34,Debit Card
+ORD2176,2025-03-19,West,Electronics,Keyboard,4,1083.5,4334.0,964.31,Credit Card
+ORD1213,2025-03-21,North,Home & Kitchen,Toaster,5,1760.41,8802.05,1805.26,Credit Card
+ORD1704,2025-03-21,West,Home & Kitchen,Toaster,7,1713.14,11991.98,2262.53,Cash
+ORD1387,2025-03-22,North,Furniture,Bookshelf,2,5198.37,10396.74,2517.09,Cash
+ORD1735,2025-03-22,West,Home & Kitchen,Cookware Set,6,3192.18,19153.08,2857.07,Cash
+ORD1215,2025-03-22,West,Furniture,Lamp,7,1081.5,7570.5,2022.74,Net Banking
+ORD1250,2025-03-22,North,Clothing,Jeans,7,1276.26,8933.82,2302.01,Net Banking
+ORD1455,2025-03-23,East,Furniture,Bookshelf,7,5166.58,36166.06,8986.94,Net Banking
+ORD2023,2025-03-23,North,Clothing,T-Shirt,3,591.81,1775.43,474.41,UPI
+ORD1287,2025-03-23,West,Electronics,Mouse,6,559.36,3356.16,374.23,Credit Card
+ORD1836,2025-03-23,East,Electronics,Monitor,3,10884.68,32654.04,6883.39,Net Banking
+ORD2148,2025-03-23,North,Clothing,Sneakers,7,3361.31,23529.17,6183.75,Credit Card
+ORD1313,2025-03-24,East,Furniture,Lamp,4,1228.63,4914.52,1286.24,Cash
+ORD2061,2025-03-24,North,Furniture,Bookshelf,1,5125.38,5125.38,753.89,UPI
+ORD1522,2025-03-24,North,Electronics,Headphones,4,1655.58,6622.32,1411.95,Credit Card
+ORD1291,2025-03-27,North,Furniture,Lamp,7,1220.17,8541.19,2304.15,Credit Card
+ORD1608,2025-03-27,East,Electronics,Monitor,6,8089.21,48535.26,5671.93,Cash
+ORD1612,2025-03-27,East,Home & Kitchen,Cookware Set,4,3044.7,12178.8,1499.38,Credit Card
+ORD1335,2025-03-28,North,Furniture,Desk,1,9162.92,9162.92,968.14,Cash
+ORD1156,2025-03-28,West,Clothing,Sneakers,4,2876.23,11504.92,2698.91,Net Banking
+ORD1684,2025-03-29,North,Furniture,Office Chair,4,6733.42,26933.68,2463.37,Net Banking
+ORD1694,2025-03-29,West,Electronics,Mouse,1,611.24,611.24,86.84,Net Banking
+ORD1767,2025-03-29,South,Furniture,Desk,3,8280.04,24840.12,4323.09,Credit Card
+ORD1361,2025-03-31,East,Clothing,Jacket,2,2493.47,4986.94,1090.68,Cash
+ORD2014,2025-03-31,North,Clothing,Jacket,7,2680.29,18762.03,2537.55,Debit Card
+ORD2035,2025-04-02,East,Furniture,Bookshelf,6,5285.58,31713.48,2834.28,UPI
+ORD1560,2025-04-03,West,Electronics,Monitor,4,9081.88,36327.52,7843.0,Cash
+ORD1765,2025-04-03,East,Furniture,Lamp,3,1112.65,3337.95,287.79,Cash
+ORD1827,2025-04-03,North,Furniture,Bookshelf,6,4695.5,28173.0,5129.32,Debit Card
+ORD1658,2025-04-04,North,Home & Kitchen,Water Bottle,1,439.34,439.34,43.07,Debit Card
+ORD1987,2025-04-05,South,Furniture,Lamp,7,1194.9,8364.3,1088.88,Cash
+ORD1998,2025-04-07,South,Electronics,Keyboard,5,1088.27,5441.35,1435.86,UPI
+ORD2065,2025-04-08,South,Clothing,T-Shirt,6,610.03,3660.18,322.94,UPI
+ORD1897,2025-04-09,South,Clothing,Jeans,7,1521.97,10653.79,1366.86,Net Banking
+ORD2182,2025-04-09,West,Clothing,Sneakers,4,3318.59,13274.36,1837.8,UPI
+ORD1377,2025-04-10,West,Electronics,Monitor,5,9238.72,46193.6,10616.9,Credit Card
+ORD1333,2025-04-12,South,Electronics,Headphones,6,1952.77,11716.62,1431.62,Net Banking
+ORD1200,2025-04-12,South,Furniture,Desk,3,7230.89,21692.67,6045.18,Credit Card
+ORD1507,2025-04-12,North,Furniture,Bookshelf,5,5074.31,25371.55,2113.36,Net Banking
+ORD2149,2025-04-13,South,Electronics,Monitor,1,10320.1,10320.1,2676.92,Cash
+ORD1769,2025-04-14,North,Clothing,Jacket,7,2928.21,20497.47,4132.82,Net Banking
+ORD1219,2025-04-16,South,Furniture,Office Chair,5,5808.14,29040.7,3820.64,Debit Card
+ORD1099,2025-04-18,North,Furniture,Bookshelf,4,5019.5,20078.0,2876.03,Cash
+ORD1815,2025-04-18,North,Home & Kitchen,Cookware Set,3,3318.05,9954.15,1144.37,UPI
+ORD1094,2025-04-19,South,Furniture,Bookshelf,2,5434.46,10868.92,1192.19,Debit Card
+ORD1760,2025-04-19,North,Electronics,Monitor,4,10293.33,41173.32,6713.57,Credit Card
+ORD1816,2025-04-19,West,Home & Kitchen,Cookware Set,4,3475.46,13901.84,1546.56,Debit Card
+ORD1556,2025-04-19,East,Furniture,Desk,5,8535.82,42679.1,5631.44,UPI
+ORD1083,2025-04-20,West,Electronics,Monitor,1,8332.76,8332.76,2161.57,UPI
+ORD1025,2025-04-20,West,Electronics,Monitor,1,8315.67,8315.67,1356.8,UPI
+ORD1595,2025-04-20,West,Clothing,Jeans,2,1243.84,2487.68,662.02,Debit Card
+ORD2146,2025-04-20,South,Home & Kitchen,Toaster,6,1798.85,10793.1,2819.83,Credit Card
+ORD1568,2025-04-20,East,Clothing,Jacket,7,2607.19,18250.33,2816.8,UPI
+ORD1276,2025-04-21,South,Electronics,Headphones,5,2000.56,10002.8,2069.05,Debit Card
+ORD1233,2025-04-21,North,Electronics,Headphones,3,1974.49,5923.47,672.91,UPI
+ORD1806,2025-04-21,East,Clothing,Sneakers,4,3356.4,13425.6,2362.99,Net Banking
+ORD1123,2025-04-23,North,Furniture,Bookshelf,7,5476.53,38335.71,10615.76,Credit Card
+ORD1600,2025-04-23,West,Electronics,Keyboard,6,1095.63,6573.78,1813.37,UPI
+ORD1596,2025-04-23,East,Clothing,Sneakers,2,3401.6,6803.2,1518.65,Net Banking
+ORD1380,2025-04-24,North,Electronics,Headphones,2,1678.52,3357.04,312.17,UPI
+ORD1447,2025-04-24,West,Electronics,Keyboard,5,1053.85,5269.25,1422.54,Cash
+ORD1954,2025-04-26,East,Furniture,Desk,4,8677.59,34710.36,4264.83,Cash
+ORD1259,2025-04-26,West,Clothing,Jeans,3,1422.85,4268.55,615.28,Credit Card
+ORD1821,2025-04-26,South,Clothing,Jeans,5,1425.08,7125.4,1005.87,Net Banking
+ORD1384,2025-04-27,West,Home & Kitchen,Mixer,6,2775.36,16652.16,3328.52,Net Banking
+ORD1572,2025-04-28,North,Clothing,Sneakers,4,3134.41,12537.64,2878.11,Debit Card
+ORD2001,2025-04-29,West,Clothing,T-Shirt,4,594.03,2376.12,269.28,UPI
+ORD2099,2025-04-29,South,Furniture,Desk,7,7829.71,54807.97,7929.83,Net Banking
+ORD2114,2025-04-29,East,Home & Kitchen,Mixer,5,2331.81,11659.05,1385.33,Net Banking
+ORD1779,2025-04-29,West,Furniture,Office Chair,6,6229.5,37377.0,6901.05,Net Banking
+ORD1762,2025-05-01,South,Electronics,Headphones,4,1869.98,7479.92,1998.16,Cash
+ORD1908,2025-05-02,North,Electronics,Headphones,1,1997.47,1997.47,216.3,Credit Card
+ORD1521,2025-05-02,South,Clothing,Jeans,6,1381.83,8290.98,1912.66,UPI
+ORD1209,2025-05-02,South,Home & Kitchen,Mixer,3,2721.3,8163.9,1735.5,UPI
+ORD1811,2025-05-04,East,Clothing,Sneakers,2,3245.28,6490.56,1101.57,Net Banking
+ORD1635,2025-05-06,South,Clothing,Sneakers,5,3402.33,17011.65,4710.82,Cash
+ORD1399,2025-05-07,South,Clothing,T-Shirt,5,523.56,2617.8,246.72,Debit Card
+ORD1143,2025-05-08,South,Home & Kitchen,Toaster,5,2079.34,10396.7,2708.45,Cash
+ORD1128,2025-05-08,North,Clothing,T-Shirt,7,585.19,4096.33,961.59,Net Banking
+ORD1698,2025-05-09,East,Electronics,Monitor,2,10201.48,20402.96,2483.63,Debit Card
+ORD1513,2025-05-10,East,Home & Kitchen,Water Bottle,5,483.31,2416.55,442.99,Cash
+ORD1646,2025-05-10,South,Home & Kitchen,Toaster,7,1726.06,12082.42,2532.7,Debit Card
+ORD1204,2025-05-10,West,Furniture,Office Chair,1,6843.57,6843.57,602.58,Debit Card
+ORD1844,2025-05-11,South,Electronics,Headphones,1,1568.43,1568.43,431.6,Cash
+ORD1493,2025-05-11,North,Home & Kitchen,Toaster,4,1666.53,6666.12,1322.92,Credit Card
+ORD1690,2025-05-11,West,Electronics,Keyboard,1,1292.36,1292.36,188.19,Net Banking
+ORD1565,2025-05-11,West,Home & Kitchen,Cookware Set,5,2945.14,14725.7,3993.2,Net Banking
+ORD1963,2025-05-12,East,Electronics,Monitor,2,9521.97,19043.94,5106.1,Debit Card
+ORD2039,2025-05-13,North,Furniture,Bookshelf,2,4256.27,8512.54,1830.07,Net Banking
+ORD1948,2025-05-13,South,Clothing,Jacket,6,2421.61,14529.66,1543.65,Cash
+ORD1501,2025-05-14,East,Electronics,Headphones,5,2043.27,10216.35,2511.49,Credit Card
+ORD1911,2025-05-14,South,Electronics,Headphones,4,1530.88,6123.52,1317.47,Credit Card
+ORD1586,2025-05-15,South,Electronics,Monitor,2,9751.22,19502.44,2984.59,Cash
+ORD1768,2025-05-16,South,Electronics,Keyboard,5,1034.38,5171.9,1236.11,Credit Card
+ORD2166,2025-05-16,East,Clothing,T-Shirt,4,508.45,2033.8,376.41,Cash
+ORD2199,2025-05-17,West,Furniture,Office Chair,4,7061.89,28247.56,7389.25,Debit Card
+ORD1558,2025-05-17,South,Home & Kitchen,Water Bottle,2,455.29,910.58,243.12,Credit Card
+ORD2020,2025-05-18,West,Electronics,Monitor,1,9908.87,9908.87,2433.47,Net Banking
+ORD2159,2025-05-19,West,Home & Kitchen,Toaster,1,1690.5,1690.5,173.85,Cash
+ORD1162,2025-05-21,North,Home & Kitchen,Mixer,5,2344.9,11724.5,2127.51,Net Banking
+ORD1674,2025-05-22,South,Furniture,Desk,5,8875.9,44379.5,4749.06,Debit Card
+ORD2068,2025-05-23,North,Clothing,Sneakers,3,3359.22,10077.66,2477.95,Credit Card
+ORD1653,2025-05-23,West,Electronics,Headphones,2,1568.76,3137.52,550.37,Credit Card
+ORD2077,2025-05-24,South,Electronics,Headphones,6,1953.04,11718.24,1380.28,Credit Card
+ORD1019,2025-05-24,North,Home & Kitchen,Mixer,4,2558.0,10232.0,1598.28,Credit Card
+ORD1516,2025-05-24,North,Electronics,Monitor,2,10523.05,21046.1,2198.43,Net Banking
+ORD1679,2025-05-25,North,Home & Kitchen,Mixer,3,2969.81,8909.43,763.26,Cash
+ORD1021,2025-05-26,South,Clothing,Sneakers,4,2975.24,11900.96,3258.9,Cash
+ORD1643,2025-05-27,East,Furniture,Desk,2,9241.15,18482.3,3660.28,UPI
+ORD1120,2025-05-28,West,Clothing,Jeans,2,1456.18,2912.36,804.86,Cash
+ORD1756,2025-05-29,North,Clothing,Jeans,4,1222.87,4891.48,1132.89,Net Banking
+ORD1813,2025-05-29,North,Clothing,Sneakers,6,2875.09,17250.54,3402.28,UPI
+ORD1278,2025-05-30,South,Furniture,Office Chair,2,5831.28,11662.56,3039.24,UPI
+ORD2162,2025-05-30,South,Clothing,Jacket,7,3077.49,21542.43,1992.9,Cash
+ORD1697,2025-05-30,East,Clothing,Jeans,3,1542.1,4626.3,891.01,Cash
+ORD1446,2025-05-30,North,Home & Kitchen,Cookware Set,4,2958.5,11834.0,1038.44,Cash
+ORD1107,2025-05-30,South,Home & Kitchen,Water Bottle,2,434.86,869.72,181.06,UPI
+ORD1835,2025-05-31,East,Home & Kitchen,Toaster,2,2182.53,4365.06,606.8,Cash
+ORD1703,2025-06-01,South,Furniture,Lamp,5,1261.02,6305.1,1729.19,Net Banking
+ORD1459,2025-06-01,East,Electronics,Mouse,2,671.55,1343.1,190.08,Credit Card
+ORD2156,2025-06-01,West,Clothing,T-Shirt,5,558.08,2790.4,627.24,UPI
+ORD2123,2025-06-03,South,Furniture,Office Chair,4,5803.62,23214.48,4882.96,Cash
+ORD1190,2025-06-03,East,Electronics,Headphones,7,1989.72,13928.04,3550.47,Credit Card
+ORD1822,2025-06-04,South,Furniture,Office Chair,7,6623.85,46366.95,12197.54,Debit Card
+ORD1356,2025-06-05,North,Clothing,Jacket,7,2755.81,19290.67,2878.41,Debit Card
+ORD1422,2025-06-05,East,Electronics,Monitor,3,10904.5,32713.5,4851.66,UPI
+ORD1861,2025-06-05,East,Home & Kitchen,Cookware Set,2,3907.26,7814.52,1172.64,UPI
+ORD1078,2025-06-08,South,Furniture,Lamp,1,1248.89,1248.89,129.5,Net Banking
+ORD1442,2025-06-08,East,Electronics,Monitor,3,9336.57,28009.71,3116.31,UPI
+ORD1700,2025-06-08,South,Furniture,Lamp,2,1185.24,2370.48,375.5,Net Banking
+ORD1487,2025-06-09,West,Electronics,Mouse,7,666.8,4667.6,674.43,Cash
+ORD1659,2025-06-10,North,Clothing,Jeans,5,1433.19,7165.95,1277.78,Debit Card
+ORD1491,2025-06-10,West,Clothing,Jacket,5,2918.9,14594.5,3474.2,Cash
+ORD1207,2025-06-10,South,Home & Kitchen,Water Bottle,2,451.21,902.42,235.91,Debit Card
+ORD2070,2025-06-12,West,Clothing,T-Shirt,5,591.04,2955.2,630.15,Credit Card
+ORD1018,2025-06-12,West,Electronics,Headphones,6,1779.41,10676.46,1198.48,Debit Card
+ORD1876,2025-06-12,North,Electronics,Headphones,3,1635.43,4906.29,1271.99,UPI
+ORD1906,2025-06-13,West,Electronics,Monitor,1,10016.96,10016.96,1270.89,Debit Card
+ORD1839,2025-06-13,West,Electronics,Headphones,3,1828.27,5484.81,1355.72,Credit Card
+ORD1551,2025-06-13,East,Home & Kitchen,Mixer,1,2863.16,2863.16,275.31,Net Banking
+ORD1638,2025-06-15,East,Home & Kitchen,Mixer,7,2883.98,20187.86,2193.61,Credit Card
+ORD1336,2025-06-16,North,Electronics,Mouse,1,638.54,638.54,163.04,Debit Card
+ORD1460,2025-06-16,West,Furniture,Office Chair,1,5350.31,5350.31,433.22,Cash
+ORD1530,2025-06-17,North,Home & Kitchen,Toaster,3,2070.29,6210.87,1322.39,Net Banking
+ORD1394,2025-06-17,East,Furniture,Office Chair,5,6849.1,34245.5,5975.63,Debit Card
+ORD1744,2025-06-17,East,Home & Kitchen,Toaster,3,2072.03,6216.09,1659.3,Debit Card
+ORD1173,2025-06-18,South,Electronics,Monitor,5,10306.44,51532.2,9996.56,UPI
+ORD1971,2025-06-18,West,Electronics,Headphones,3,1965.02,5895.06,619.37,UPI
+ORD1770,2025-06-19,North,Home & Kitchen,Water Bottle,3,477.74,1433.22,182.38,Credit Card
+ORD1172,2025-06-20,South,Clothing,Jeans,7,1558.91,10912.37,1700.26,Debit Card
+ORD1630,2025-06-21,South,Clothing,Jacket,1,2977.84,2977.84,749.48,UPI
+ORD2126,2025-06-21,East,Home & Kitchen,Water Bottle,3,486.28,1458.84,133.91,Credit Card
+ORD1302,2025-06-22,East,Clothing,Jacket,1,2766.16,2766.16,340.51,Cash
+ORD1235,2025-06-23,North,Clothing,Jeans,4,1298.13,5192.52,1196.7,Debit Card
+ORD1664,2025-06-23,West,Clothing,T-Shirt,2,484.29,968.58,94.06,Credit Card
+ORD2067,2025-06-26,South,Furniture,Lamp,2,1016.43,2032.86,228.02,Credit Card
+ORD1991,2025-06-26,East,Furniture,Office Chair,2,5712.51,11425.02,3154.77,Credit Card
+ORD1605,2025-06-26,North,Clothing,Jeans,3,1389.18,4167.54,809.11,Credit Card
+ORD1140,2025-06-26,North,Clothing,Jacket,7,2876.23,20133.61,4241.91,Credit Card
+ORD1350,2025-06-27,North,Electronics,Monitor,3,9590.1,28770.3,5041.33,Debit Card
+ORD1881,2025-06-29,West,Furniture,Lamp,6,941.41,5648.46,760.43,Debit Card
+ORD1984,2025-07-01,North,Electronics,Mouse,3,682.75,2048.25,540.9,Debit Card
+ORD1230,2025-07-01,North,Clothing,Jeans,2,1526.58,3053.16,544.23,Net Banking
+ORD1205,2025-07-01,West,Clothing,Sneakers,6,3672.14,22032.84,4104.34,Cash
+ORD1124,2025-07-02,South,Home & Kitchen,Water Bottle,7,429.28,3004.96,314.84,UPI
+ORD1199,2025-07-02,North,Furniture,Bookshelf,1,5222.83,5222.83,639.23,Net Banking
+ORD1454,2025-07-03,West,Electronics,Headphones,5,1804.15,9020.75,2026.84,Net Banking
+ORD2071,2025-07-04,West,Clothing,Sneakers,3,3351.45,10054.35,2113.31,Net Banking
+ORD1809,2025-07-04,West,Home & Kitchen,Cookware Set,4,3027.99,12111.96,3208.82,Debit Card
+ORD1252,2025-07-05,North,Electronics,Mouse,7,712.36,4986.52,923.56,Net Banking
+ORD1914,2025-07-05,West,Furniture,Bookshelf,7,4133.51,28934.57,5519.34,Debit Card
+ORD1660,2025-07-06,North,Electronics,Mouse,3,649.41,1948.23,342.59,UPI
+ORD1479,2025-07-06,South,Home & Kitchen,Water Bottle,3,430.99,1292.97,106.27,Debit Card
+ORD2196,2025-07-06,North,Furniture,Office Chair,5,5911.61,29558.05,3312.11,Cash
+ORD1461,2025-07-07,West,Home & Kitchen,Toaster,3,1883.83,5651.49,1001.5,Debit Card
+ORD1427,2025-07-07,North,Electronics,Headphones,3,2065.04,6195.12,1646.08,Debit Card
+ORD1743,2025-07-08,West,Furniture,Lamp,2,1262.44,2524.88,582.92,Net Banking
+ORD1168,2025-07-08,West,Home & Kitchen,Water Bottle,2,515.26,1030.52,168.86,Debit Card
+ORD2019,2025-07-08,North,Home & Kitchen,Cookware Set,1,3240.54,3240.54,495.39,Net Banking
+ORD1024,2025-07-08,South,Clothing,Sneakers,1,3410.68,3410.68,567.6,Cash
+ORD1529,2025-07-09,South,Furniture,Bookshelf,6,4907.81,29446.86,7437.84,Credit Card
+ORD1879,2025-07-09,North,Furniture,Office Chair,1,6235.21,6235.21,1313.63,Credit Card
+ORD1364,2025-07-09,North,Clothing,Jacket,1,2776.95,2776.95,499.4,Cash
+ORD1379,2025-07-09,West,Electronics,Headphones,1,1829.15,1829.15,154.07,Credit Card
+ORD1121,2025-07-10,South,Home & Kitchen,Cookware Set,7,3811.39,26679.73,5979.97,Net Banking
+ORD1002,2025-07-10,West,Furniture,Lamp,6,1194.4,7166.4,756.93,Debit Card
+ORD1114,2025-07-11,East,Clothing,Jacket,6,2428.81,14572.86,2234.34,Debit Card
+ORD1218,2025-07-12,East,Electronics,Monitor,7,10248.38,71738.66,12634.72,Debit Card
+ORD1072,2025-07-12,North,Furniture,Bookshelf,6,5230.91,31385.46,5600.13,Debit Card
+ORD1819,2025-07-13,North,Clothing,T-Shirt,6,605.43,3632.58,426.07,Credit Card
+ORD1870,2025-07-13,South,Clothing,Sneakers,7,3562.09,24934.63,4585.91,Net Banking
+ORD1912,2025-07-16,South,Electronics,Monitor,7,10138.71,70970.97,6025.2,Cash
+ORD1451,2025-07-18,South,Furniture,Bookshelf,7,4625.57,32378.99,6394.98,Net Banking
+ORD1498,2025-07-18,West,Home & Kitchen,Cookware Set,6,3708.76,22252.56,2273.41,Cash
+ORD2194,2025-07-18,East,Electronics,Headphones,1,1684.7,1684.7,343.97,Cash
+ORD1087,2025-07-18,South,Home & Kitchen,Toaster,1,2012.93,2012.93,498.39,UPI
+ORD2002,2025-07-19,West,Furniture,Desk,5,8884.49,44422.45,9789.66,Debit Card
+ORD1355,2025-07-20,South,Furniture,Bookshelf,1,4988.51,4988.51,1279.23,Cash
+ORD1074,2025-07-20,East,Furniture,Desk,7,8936.64,62556.48,9178.76,Net Banking
+ORD2083,2025-07-20,East,Home & Kitchen,Cookware Set,1,3227.82,3227.82,380.06,Cash
+ORD1591,2025-07-21,West,Home & Kitchen,Mixer,1,2325.4,2325.4,610.83,Debit Card
+ORD1898,2025-07-21,West,Furniture,Desk,3,7510.85,22532.55,3102.22,Debit Card
+ORD1323,2025-07-21,East,Furniture,Desk,6,9193.22,55159.32,8586.3,Net Banking
+ORD1192,2025-07-22,South,Electronics,Mouse,1,653.44,653.44,116.39,Debit Card
+ORD1308,2025-07-25,North,Clothing,Jeans,2,1504.16,3008.32,731.07,Debit Card
+ORD1508,2025-07-25,West,Home & Kitchen,Water Bottle,2,433.43,866.86,71.5,Debit Card
+ORD2018,2025-07-27,West,Electronics,Keyboard,4,1169.87,4679.48,1251.63,Credit Card
+ORD2058,2025-07-27,East,Home & Kitchen,Mixer,2,2642.76,5285.52,747.51,Cash
+ORD1546,2025-07-27,East,Clothing,Jacket,6,2494.8,14968.8,2375.42,Net Banking
+ORD1229,2025-07-29,West,Home & Kitchen,Cookware Set,3,3738.76,11216.28,2739.53,Debit Card
+ORD1409,2025-07-29,West,Home & Kitchen,Cookware Set,6,3535.0,21210.0,5638.31,Net Banking
+ORD1693,2025-07-31,East,Clothing,Jeans,4,1192.82,4771.28,656.72,Cash
+ORD1917,2025-07-31,East,Furniture,Bookshelf,5,5303.8,26519.0,7325.94,Cash
+ORD1142,2025-08-01,West,Electronics,Monitor,2,10308.9,20617.8,3457.14,Debit Card
+ORD1717,2025-08-01,South,Electronics,Mouse,5,630.83,3154.15,708.09,Net Banking
+ORD2119,2025-08-01,West,Clothing,Jeans,5,1435.54,7177.7,587.76,Debit Card
+ORD1481,2025-08-02,South,Furniture,Bookshelf,2,5164.43,10328.86,2670.1,Net Banking
+ORD1316,2025-08-02,East,Furniture,Office Chair,2,6846.98,13693.96,3820.13,Net Banking
+ORD1126,2025-08-03,East,Electronics,Keyboard,1,1050.53,1050.53,200.75,Net Banking
+ORD2094,2025-08-04,East,Clothing,Sneakers,2,2855.74,5711.48,1049.06,UPI
+ORD1169,2025-08-04,West,Home & Kitchen,Mixer,1,2615.78,2615.78,422.69,UPI
+ORD1670,2025-08-04,South,Clothing,Jacket,6,2875.28,17251.68,4050.18,Credit Card
+ORD1357,2025-08-05,West,Electronics,Headphones,3,1670.78,5012.34,554.9,Credit Card
+ORD2129,2025-08-05,South,Electronics,Keyboard,1,1302.22,1302.22,201.99,Cash
+ORD1049,2025-08-05,West,Clothing,Sneakers,2,2943.34,5886.68,1095.83,Cash
+ORD2184,2025-08-06,North,Furniture,Bookshelf,5,5199.14,25995.7,6596.68,Credit Card
+ORD1825,2025-08-06,South,Furniture,Lamp,4,1227.72,4910.88,771.25,Net Banking
+ORD1863,2025-08-06,South,Electronics,Monitor,7,8811.98,61683.86,15047.64,UPI
+ORD1555,2025-08-07,North,Clothing,T-Shirt,3,613.92,1841.76,165.34,Cash
+ORD1129,2025-08-08,North,Furniture,Bookshelf,3,4150.51,12451.53,1580.19,Cash
+ORD1931,2025-08-09,East,Electronics,Mouse,4,577.12,2308.48,242.14,Debit Card
+ORD1772,2025-08-10,South,Clothing,T-Shirt,3,539.69,1619.07,358.22,UPI
+ORD1946,2025-08-10,West,Home & Kitchen,Cookware Set,5,3154.47,15772.35,3170.8,Debit Card
+ORD1066,2025-08-11,North,Clothing,Jacket,2,2827.49,5654.98,1168.23,Credit Card
+ORD1841,2025-08-12,North,Furniture,Office Chair,1,5466.82,5466.82,1109.14,Cash
+ORD1134,2025-08-13,West,Clothing,Jacket,3,3218.94,9656.82,1344.93,Debit Card
+ORD1545,2025-08-13,South,Furniture,Bookshelf,7,4591.61,32141.27,5209.08,UPI
+ORD1781,2025-08-15,North,Clothing,T-Shirt,6,583.8,3502.8,651.76,Credit Card
+ORD1934,2025-08-15,East,Electronics,Keyboard,5,1142.52,5712.6,1456.6,Credit Card
+ORD1406,2025-08-15,North,Clothing,Jeans,6,1348.69,8092.14,1505.85,Debit Card
+ORD1269,2025-08-15,East,Electronics,Headphones,3,1790.15,5370.45,1035.84,Net Banking
+ORD2089,2025-08-16,South,Electronics,Headphones,3,1972.1,5916.3,1347.45,Net Banking
+ORD1645,2025-08-16,North,Home & Kitchen,Cookware Set,4,3665.12,14660.48,3212.26,UPI
+ORD1782,2025-08-17,East,Furniture,Bookshelf,1,5348.98,5348.98,1013.11,Net Banking
+ORD1158,2025-08-17,North,Electronics,Keyboard,6,1134.62,6807.72,1632.78,Cash
+ORD1052,2025-08-19,South,Home & Kitchen,Water Bottle,6,396.71,2380.26,222.11,Debit Card
+ORD2186,2025-08-21,North,Clothing,T-Shirt,4,602.35,2409.4,615.58,UPI
+ORD1523,2025-08-21,North,Clothing,Sneakers,7,3193.12,22351.84,5243.27,Credit Card
+ORD1197,2025-08-21,West,Home & Kitchen,Toaster,1,2037.72,2037.72,354.06,UPI
+ORD1438,2025-08-21,North,Furniture,Office Chair,2,6356.54,12713.08,1686.9,Net Banking
+ORD1337,2025-08-22,South,Home & Kitchen,Water Bottle,1,483.66,483.66,66.54,UPI
+ORD1716,2025-08-22,North,Furniture,Desk,1,7879.52,7879.52,1804.85,UPI
+ORD1540,2025-08-22,West,Electronics,Headphones,6,1547.36,9284.16,1473.03,Net Banking
+ORD1916,2025-08-23,East,Home & Kitchen,Mixer,3,2271.67,6815.01,1212.02,UPI
+ORD1599,2025-08-23,West,Furniture,Lamp,7,1037.15,7260.05,1377.89,Debit Card
+ORD1728,2025-08-23,East,Clothing,T-Shirt,4,503.25,2013.0,484.95,Debit Card
+ORD1669,2025-08-23,East,Electronics,Keyboard,6,1076.74,6460.44,650.58,Debit Card
+ORD1299,2025-08-24,West,Furniture,Office Chair,6,6475.62,38853.72,9183.13,Debit Card
+ORD1234,2025-08-24,North,Electronics,Mouse,2,657.59,1315.18,320.69,UPI
+ORD1127,2025-08-24,West,Clothing,Sneakers,4,2755.49,11021.96,1703.34,UPI
+ORD1053,2025-08-25,West,Clothing,T-Shirt,2,518.71,1037.42,112.84,Net Banking
+ORD2174,2025-08-26,North,Furniture,Desk,3,9049.64,27148.92,2868.54,UPI
+ORD1080,2025-08-26,South,Electronics,Keyboard,6,1126.33,6757.98,1160.41,Debit Card
+ORD2144,2025-08-26,West,Clothing,T-Shirt,4,631.96,2527.84,251.94,UPI
+ORD1243,2025-08-27,West,Clothing,Sneakers,1,3258.77,3258.77,511.87,Credit Card
+ORD2090,2025-08-27,East,Clothing,Jeans,2,1337.86,2675.72,501.64,Debit Card
+ORD1494,2025-08-27,South,Electronics,Monitor,7,9766.35,68364.45,13554.79,Credit Card
+ORD1696,2025-08-27,South,Furniture,Desk,6,9543.08,57258.48,15254.92,Debit Card
+ORD1888,2025-08-28,South,Electronics,Monitor,6,8748.43,52490.58,7310.76,Credit Card
+ORD1823,2025-08-28,South,Clothing,Jeans,5,1513.74,7568.7,1362.84,Cash
+ORD1849,2025-08-28,East,Furniture,Lamp,7,1092.17,7645.19,1389.58,Cash
+ORD1034,2025-08-29,North,Furniture,Desk,3,9286.04,27858.12,3995.63,Net Banking
+ORD2088,2025-08-29,West,Clothing,T-Shirt,4,501.19,2004.76,538.86,UPI
+ORD1009,2025-08-31,West,Home & Kitchen,Cookware Set,2,3604.27,7208.54,1027.02,Net Banking
+ORD1681,2025-09-01,North,Home & Kitchen,Mixer,4,2618.27,10473.08,2738.08,Net Banking
+ORD1517,2025-09-03,South,Clothing,T-Shirt,3,480.16,1440.48,171.31,UPI
+ORD1757,2025-09-03,South,Furniture,Office Chair,4,7005.34,28021.36,3509.33,Debit Card
+ORD1271,2025-09-04,East,Home & Kitchen,Toaster,2,1777.11,3554.22,500.29,Net Banking
+ORD1279,2025-09-04,North,Clothing,Sneakers,6,2832.8,16996.8,1563.11,Net Banking
+ORD2005,2025-09-05,South,Furniture,Lamp,3,1225.11,3675.33,756.76,Cash
+ORD2107,2025-09-07,South,Furniture,Desk,4,8547.98,34191.92,5106.58,Net Banking
+ORD1103,2025-09-07,East,Electronics,Headphones,7,1560.01,10920.07,1486.46,Credit Card
+ORD1628,2025-09-08,North,Furniture,Lamp,4,953.75,3815.0,897.98,Credit Card
+ORD1549,2025-09-09,West,Home & Kitchen,Mixer,3,2346.48,7039.44,1639.92,Credit Card
+ORD1115,2025-09-09,East,Home & Kitchen,Cookware Set,7,3382.22,23675.54,5533.58,Net Banking
+ORD1189,2025-09-10,North,Clothing,Jeans,2,1265.39,2530.78,411.79,Debit Card
+ORD1185,2025-09-10,East,Clothing,T-Shirt,6,569.26,3415.56,643.74,UPI
+ORD2165,2025-09-10,South,Furniture,Bookshelf,3,5118.12,15354.36,1762.64,Credit Card
+ORD1334,2025-09-12,West,Furniture,Lamp,2,1010.13,2020.26,182.04,Net Banking
+ORD1926,2025-09-12,North,Furniture,Bookshelf,2,4556.53,9113.06,1084.72,Credit Card
+ORD1899,2025-09-13,North,Home & Kitchen,Water Bottle,7,516.98,3618.86,367.11,Credit Card
+ORD2007,2025-09-14,South,Electronics,Headphones,6,1555.07,9330.42,1725.75,Cash
+ORD1132,2025-09-15,South,Furniture,Desk,6,7987.31,47923.86,9491.99,Credit Card
+ORD1419,2025-09-15,North,Furniture,Desk,1,8683.47,8683.47,1066.04,Net Banking
+ORD1999,2025-09-16,East,Clothing,T-Shirt,3,583.62,1750.86,264.51,Debit Card
+ORD1471,2025-09-16,West,Home & Kitchen,Mixer,4,2393.07,9572.28,1815.43,Debit Card
+ORD1850,2025-09-16,East,Clothing,Jeans,4,1198.73,4794.92,571.34,Net Banking
+ORD1537,2025-09-16,East,Furniture,Lamp,5,985.65,4928.25,968.58,Credit Card
+ORD1300,2025-09-17,South,Clothing,Jacket,2,2910.09,5820.18,870.32,Cash
+ORD1922,2025-09-18,North,Furniture,Desk,7,7780.39,54462.73,5515.77,Net Banking
+ORD1992,2025-09-19,East,Home & Kitchen,Mixer,4,2399.53,9598.12,1460.65,Cash
+ORD1714,2025-09-21,North,Clothing,Sneakers,6,3183.59,19101.54,4726.49,Credit Card
+ORD1327,2025-09-21,North,Clothing,Jeans,6,1459.75,8758.5,1910.06,Net Banking
+ORD1470,2025-09-22,South,Electronics,Headphones,7,1981.19,13868.33,1356.13,UPI
+ORD1495,2025-09-23,South,Furniture,Desk,6,9069.47,54416.82,10010.01,Credit Card
+ORD2171,2025-09-23,South,Furniture,Lamp,6,942.82,5656.92,736.83,UPI
+ORD1174,2025-09-24,North,Home & Kitchen,Toaster,5,2069.92,10349.6,1034.68,Credit Card
+ORD1122,2025-09-25,West,Furniture,Lamp,4,972.65,3890.6,881.15,Debit Card
+ORD1677,2025-09-25,East,Electronics,Keyboard,1,1352.06,1352.06,258.74,Credit Card
+ORD1785,2025-09-25,North,Clothing,T-Shirt,7,524.59,3672.13,971.6,Credit Card
+ORD1636,2025-09-25,North,Clothing,T-Shirt,1,527.67,527.67,42.67,Debit Card
+ORD1468,2025-09-26,East,Electronics,Monitor,2,9128.28,18256.56,3533.54,UPI
+ORD1705,2025-09-26,West,Furniture,Bookshelf,5,4237.9,21189.5,3309.55,Debit Card
+ORD1051,2025-09-26,South,Electronics,Monitor,7,9368.61,65580.27,8497.1,Credit Card
+ORD1552,2025-09-27,East,Clothing,Sneakers,7,3390.49,23733.43,5098.67,Debit Card
+ORD1720,2025-09-27,North,Clothing,Sneakers,4,3567.53,14270.12,3856.59,Debit Card
+ORD2135,2025-09-27,North,Home & Kitchen,Water Bottle,5,431.33,2156.65,409.39,Debit Card
+ORD1476,2025-09-29,South,Electronics,Headphones,6,1855.14,11130.84,1188.3,Cash
+ORD1563,2025-09-30,South,Electronics,Headphones,2,1904.49,3808.98,335.15,UPI
+ORD2168,2025-09-30,North,Electronics,Headphones,7,1806.81,12647.67,2209.2,UPI
+ORD2055,2025-10-01,South,Clothing,Sneakers,5,3512.22,17561.1,4424.38,Credit Card
+ORD1915,2025-10-02,South,Furniture,Desk,1,7640.01,7640.01,1167.69,Net Banking
+ORD2155,2025-10-02,South,Home & Kitchen,Toaster,2,1753.4,3506.8,650.18,Credit Card
+ORD1183,2025-10-02,East,Clothing,Sneakers,3,3585.58,10756.74,2978.69,Net Banking
+ORD1231,2025-10-04,South,Clothing,T-Shirt,4,483.36,1933.44,214.04,Debit Card
+ORD2158,2025-10-04,West,Electronics,Monitor,6,10396.8,62380.8,15118.29,Debit Card
+ORD1982,2025-10-04,South,Home & Kitchen,Water Bottle,3,398.93,1196.79,259.1,Credit Card
+ORD1164,2025-10-05,North,Furniture,Lamp,1,1111.95,1111.95,227.24,Credit Card
+ORD2098,2025-10-05,East,Clothing,Sneakers,6,2857.45,17144.7,2784.66,Cash
+ORD1932,2025-10-06,South,Home & Kitchen,Toaster,3,1676.2,5028.6,979.87,UPI
+ORD1091,2025-10-08,South,Electronics,Headphones,2,1913.17,3826.34,438.6,UPI
+ORD1348,2025-10-09,South,Electronics,Monitor,6,8690.39,52142.34,9711.96,Cash
+ORD2147,2025-10-09,West,Electronics,Keyboard,5,1265.1,6325.5,1639.15,UPI
+ORD1973,2025-10-09,West,Home & Kitchen,Water Bottle,1,419.14,419.14,98.51,Cash
+ORD1726,2025-10-09,North,Clothing,Jacket,6,2944.85,17669.1,3684.82,UPI
+ORD1101,2025-10-09,East,Home & Kitchen,Water Bottle,4,506.84,2027.36,366.4,Debit Card
+ORD1133,2025-10-10,East,Electronics,Keyboard,4,1087.53,4350.12,421.8,Credit Card
+ORD1853,2025-10-10,West,Furniture,Lamp,6,1028.43,6170.58,1501.86,Cash
+ORD1458,2025-10-11,South,Furniture,Office Chair,4,6691.43,26765.72,3210.79,Credit Card
+ORD1603,2025-10-12,East,Clothing,Jeans,3,1510.07,4530.21,995.01,Credit Card
+ORD1519,2025-10-14,West,Home & Kitchen,Toaster,5,1986.96,9934.8,1041.98,Credit Card
+ORD1542,2025-10-14,East,Electronics,Keyboard,4,1102.78,4411.12,503.21,Cash
+ORD1037,2025-10-15,North,Home & Kitchen,Toaster,2,1910.75,3821.5,547.18,Cash
+ORD1434,2025-10-15,East,Electronics,Keyboard,7,1173.35,8213.45,1195.56,Debit Card
+ORD1131,2025-10-16,South,Home & Kitchen,Cookware Set,5,3575.05,17875.25,2279.66,Net Banking
+ORD2030,2025-10-16,West,Clothing,Sneakers,1,3184.0,3184.0,824.2,Credit Card
+ORD1534,2025-10-16,South,Furniture,Lamp,3,958.14,2874.42,560.41,Debit Card
+ORD2008,2025-10-16,West,Electronics,Headphones,3,1632.65,4897.95,1258.3,Cash
+ORD1031,2025-10-17,South,Clothing,Sneakers,1,2854.64,2854.64,544.69,UPI
+ORD1139,2025-10-17,West,Home & Kitchen,Cookware Set,3,3129.8,9389.4,1362.11,Net Banking
+ORD1627,2025-10-20,South,Electronics,Keyboard,2,1055.39,2110.78,187.0,Cash
+ORD1887,2025-10-21,East,Home & Kitchen,Cookware Set,6,3737.99,22427.94,3462.89,Debit Card
+ORD2142,2025-10-22,East,Electronics,Keyboard,6,1322.15,7932.9,726.06,Cash
+ORD1747,2025-10-24,West,Furniture,Lamp,2,1124.26,2248.52,440.33,UPI
+ORD1371,2025-10-24,South,Electronics,Headphones,2,1800.11,3600.22,832.44,Net Banking
+ORD1832,2025-10-25,North,Electronics,Headphones,3,1568.39,4705.17,800.75,Credit Card
+ORD1733,2025-10-26,South,Electronics,Headphones,7,2010.61,14074.27,3038.5,Credit Card
+ORD1116,2025-10-26,South,Clothing,Jacket,4,2873.18,11492.72,2873.81,Credit Card
+ORD1452,2025-10-27,East,Clothing,Jacket,1,3046.69,3046.69,279.51,Debit Card
+ORD1212,2025-10-27,East,Clothing,Jacket,7,2550.12,17850.84,3363.38,Cash
+ORD2153,2025-10-27,West,Furniture,Office Chair,2,6655.04,13310.08,3545.34,Debit Card
+ORD1858,2025-10-27,West,Home & Kitchen,Mixer,7,2378.78,16651.46,4643.36,Cash
+ORD2132,2025-10-28,West,Home & Kitchen,Mixer,5,2833.58,14167.9,1511.04,Cash
+ORD1217,2025-10-29,West,Home & Kitchen,Mixer,3,2930.62,8791.86,2186.22,Net Banking
+ORD1339,2025-10-29,South,Home & Kitchen,Toaster,7,1755.63,12289.41,2793.44,Cash
+ORD1290,2025-10-29,West,Electronics,Monitor,3,9606.07,28818.21,5913.44,Credit Card
+ORD1506,2025-10-29,South,Clothing,T-Shirt,7,616.41,4314.87,1060.67,Cash
+ORD1777,2025-10-30,South,Clothing,Jacket,4,2978.82,11915.28,2058.07,Net Banking
+ORD1136,2025-10-31,North,Electronics,Keyboard,4,1198.89,4795.56,512.52,Credit Card
+ORD1947,2025-10-31,West,Electronics,Keyboard,3,1143.57,3430.71,436.85,Net Banking
+ORD1619,2025-10-31,North,Clothing,Sneakers,2,3536.25,7072.5,1930.2,Debit Card
+ORD1933,2025-10-31,South,Clothing,Jacket,6,2762.01,16572.06,1601.14,Debit Card
+ORD2120,2025-10-31,East,Electronics,Monitor,5,9254.11,46270.55,9017.83,Debit Card
+ORD1033,2025-10-31,North,Clothing,T-Shirt,5,505.49,2527.45,221.11,Debit Card
+ORD2047,2025-10-31,West,Home & Kitchen,Toaster,1,1846.39,1846.39,297.28,Cash
+ORD1553,2025-11-02,North,Clothing,Jacket,6,2464.44,14786.64,2116.75,UPI
+ORD1930,2025-11-02,West,Furniture,Lamp,5,1005.98,5029.9,714.25,Debit Card
+ORD1157,2025-11-02,West,Clothing,Jeans,2,1380.87,2761.74,554.24,Net Banking
+ORD1882,2025-11-02,West,Home & Kitchen,Water Bottle,4,433.21,1732.84,441.88,UPI
+ORD1081,2025-11-02,South,Electronics,Keyboard,4,1301.27,5205.08,531.53,Net Banking
+ORD1202,2025-11-04,East,Clothing,Jeans,2,1324.05,2648.1,596.45,Debit Card
+ORD1641,2025-11-05,East,Furniture,Lamp,3,1237.5,3712.5,779.17,Net Banking
+ORD1921,2025-11-05,South,Clothing,Jacket,3,3208.74,9626.22,2024.78,Cash
+ORD1263,2025-11-06,East,Home & Kitchen,Cookware Set,1,3480.56,3480.56,281.66,UPI
+ORD1609,2025-11-06,South,Home & Kitchen,Cookware Set,2,3670.02,7340.04,1243.97,Cash
+ORD1027,2025-11-07,East,Home & Kitchen,Mixer,3,2663.23,7989.69,1193.45,Debit Card
+ORD1003,2025-11-08,East,Furniture,Desk,2,8866.86,17733.72,4336.82,Debit Card
+ORD1312,2025-11-10,North,Furniture,Lamp,1,1099.32,1099.32,229.32,Net Banking
+ORD1581,2025-11-11,South,Electronics,Keyboard,4,1073.72,4294.88,1200.05,Credit Card
+ORD1374,2025-11-12,East,Furniture,Lamp,3,1002.27,3006.81,558.39,Net Banking
+ORD1864,2025-11-14,West,Clothing,Jacket,4,3041.8,12167.2,3050.64,Credit Card
+ORD1441,2025-11-15,South,Clothing,T-Shirt,3,615.13,1845.39,216.27,Credit Card
+ORD1663,2025-11-15,South,Electronics,Mouse,6,658.98,3953.88,803.93,Credit Card
+ORD1076,2025-11-15,North,Home & Kitchen,Mixer,1,2551.57,2551.57,399.74,Cash
+ORD1077,2025-11-15,North,Electronics,Monitor,7,10298.86,72092.02,12679.11,Credit Card
+ORD1692,2025-11-16,North,Furniture,Lamp,3,1232.76,3698.28,310.98,Cash
+ORD1925,2025-11-17,East,Clothing,T-Shirt,5,572.87,2864.35,744.5,UPI
+ORD1867,2025-11-17,North,Home & Kitchen,Mixer,5,2262.74,11313.7,1977.76,Net Banking
+ORD2033,2025-11-17,East,Home & Kitchen,Toaster,4,1686.62,6746.48,1099.82,Cash
+ORD1502,2025-11-18,West,Home & Kitchen,Mixer,5,2940.91,14704.55,2742.15,Cash
+ORD2170,2025-11-19,West,Electronics,Mouse,5,595.3,2976.5,297.71,Cash
+ORD1408,2025-11-19,North,Electronics,Mouse,6,556.84,3341.04,669.13,Cash
+ORD1188,2025-11-19,East,Electronics,Headphones,5,1595.15,7975.75,2067.51,UPI
+ORD1070,2025-11-22,North,Home & Kitchen,Toaster,7,1759.43,12316.01,2438.76,UPI
+ORD1206,2025-11-23,South,Electronics,Keyboard,3,1151.88,3455.64,786.86,Debit Card
+ORD1275,2025-11-23,South,Electronics,Headphones,4,1748.7,6994.8,1691.3,Net Banking
+ORD1604,2025-11-24,South,Home & Kitchen,Water Bottle,6,394.86,2369.16,344.08,Credit Card
+ORD2086,2025-11-25,North,Electronics,Monitor,7,10404.56,72831.92,19341.8,Cash
+ORD1872,2025-11-27,East,Electronics,Monitor,7,8969.58,62787.06,11127.85,Cash
+ORD1194,2025-11-27,West,Electronics,Keyboard,6,1078.89,6473.34,1235.65,Credit Card
+ORD1648,2025-11-28,East,Electronics,Headphones,4,1683.83,6735.32,1017.31,Credit Card
+ORD1179,2025-11-29,South,Electronics,Keyboard,1,1107.69,1107.69,110.53,Cash
+ORD1069,2025-12-01,South,Furniture,Office Chair,7,6759.64,47317.48,9403.71,Cash
+ORD1106,2025-12-01,South,Furniture,Desk,4,9763.43,39053.72,9155.01,Credit Card
+ORD1028,2025-12-01,North,Clothing,T-Shirt,2,547.08,1094.16,258.82,UPI
+ORD1758,2025-12-02,East,Furniture,Lamp,2,977.2,1954.4,292.77,Cash
+ORD1525,2025-12-02,West,Clothing,Sneakers,7,2939.2,20574.4,5480.3,Debit Card
+ORD1791,2025-12-02,North,Electronics,Keyboard,3,1359.97,4079.91,909.75,UPI
+ORD1301,2025-12-03,East,Home & Kitchen,Water Bottle,7,432.57,3027.99,499.67,Net Banking
+ORD1755,2025-12-03,South,Furniture,Lamp,3,1159.63,3478.89,847.33,Cash
+ORD1367,2025-12-04,South,Furniture,Desk,7,8373.97,58617.79,6810.03,Credit Card
+ORD1746,2025-12-04,North,Home & Kitchen,Toaster,6,1756.88,10541.28,2339.36,Cash
+ORD1615,2025-12-05,North,Clothing,T-Shirt,4,602.1,2408.4,541.2,Net Banking
+ORD2100,2025-12-05,East,Clothing,Jeans,7,1318.63,9230.41,781.87,Credit Card
+ORD1282,2025-12-05,North,Furniture,Desk,2,7465.43,14930.86,3784.38,Cash
+ORD1633,2025-12-05,North,Home & Kitchen,Toaster,1,1696.27,1696.27,378.24,Cash
+ORD1322,2025-12-06,West,Home & Kitchen,Cookware Set,3,3159.89,9479.67,1573.54,Debit Card
+ORD1727,2025-12-06,South,Electronics,Headphones,6,1853.38,11120.28,1814.13,Debit Card
+ORD1007,2025-12-08,North,Home & Kitchen,Water Bottle,3,426.49,1279.47,197.16,Debit Card
+ORD1582,2025-12-08,South,Furniture,Bookshelf,3,4162.95,12488.85,3304.21,Debit Card
+ORD1437,2025-12-08,West,Electronics,Mouse,4,715.94,2863.76,310.49,Debit Card
+ORD1593,2025-12-09,North,Electronics,Mouse,5,572.15,2860.75,567.68,Credit Card
+ORD1395,2025-12-09,West,Furniture,Desk,7,9094.47,63661.29,9790.96,UPI
+ORD1510,2025-12-10,West,Home & Kitchen,Cookware Set,1,3066.39,3066.39,441.36,Credit Card
+ORD2110,2025-12-11,North,Furniture,Desk,1,8810.25,8810.25,1887.02,Debit Card
+ORD1041,2025-12-11,West,Home & Kitchen,Toaster,3,1900.42,5701.26,620.18,UPI
+ORD1891,2025-12-12,South,Electronics,Mouse,4,679.91,2719.64,576.81,Debit Card
+ORD1580,2025-12-13,East,Furniture,Office Chair,3,5649.46,16948.38,3467.88,Debit Card
+ORD1483,2025-12-13,West,Furniture,Bookshelf,7,4680.35,32762.45,6142.55,Debit Card
+ORD1416,2025-12-14,North,Clothing,Jacket,7,2536.65,17756.55,2490.89,UPI
+ORD1283,2025-12-14,East,Furniture,Lamp,1,1212.91,1212.91,325.88,UPI
+ORD1412,2025-12-15,North,Electronics,Keyboard,2,1190.96,2381.92,252.92,UPI
+ORD1092,2025-12-17,South,Home & Kitchen,Mixer,3,2567.68,7703.04,1824.2,Cash
+ORD1060,2025-12-17,East,Home & Kitchen,Toaster,2,2072.15,4144.3,977.62,Cash
+ORD1090,2025-12-17,North,Electronics,Monitor,4,9817.9,39271.6,3569.79,Cash
+ORD1910,2025-12-17,South,Furniture,Desk,5,7868.24,39341.2,8857.34,Credit Card
+ORD1298,2025-12-18,South,Furniture,Office Chair,5,6142.35,30711.75,7965.13,Debit Card
+ORD1579,2025-12-18,East,Electronics,Headphones,7,1863.54,13044.78,2635.8,Net Banking
+ORD2116,2025-12-19,East,Electronics,Headphones,1,1895.44,1895.44,474.12,Cash
+ORD1341,2025-12-20,East,Home & Kitchen,Toaster,2,1815.67,3631.34,754.03,Debit Card
+ORD1453,2025-12-22,South,Home & Kitchen,Water Bottle,4,444.38,1777.52,175.19,Debit Card
+ORD1778,2025-12-22,South,Electronics,Headphones,5,1988.67,9943.35,2642.8,Credit Card
+ORD1478,2025-12-22,North,Clothing,Sneakers,2,2763.09,5526.18,1268.89,UPI
+ORD1792,2025-12-24,North,Electronics,Monitor,2,10773.71,21547.42,2180.61,Credit Card
+ORD1354,2025-12-24,East,Clothing,T-Shirt,1,479.72,479.72,51.09,Net Banking
+ORD2060,2025-12-25,West,Home & Kitchen,Water Bottle,2,415.09,830.18,109.96,UPI
+ORD2157,2025-12-27,East,Clothing,Sneakers,7,3166.4,22164.8,5612.39,Credit Card
+ORD1373,2025-12-27,South,Furniture,Bookshelf,6,5506.0,33036.0,6123.38,Cash
+ORD2075,2025-12-29,North,Furniture,Office Chair,4,5326.21,21304.84,4249.62,Cash
+ORD1957,2025-12-30,South,Furniture,Desk,5,9561.57,47807.85,9421.11,Net Banking
+ORD2062,2025-12-31,West,Clothing,Jacket,1,2627.42,2627.42,306.85,Credit Card
